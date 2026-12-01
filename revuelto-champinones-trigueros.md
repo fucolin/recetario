@@ -4,6 +4,7 @@ id: revuelto-champinones-trigueros
 familia: revuelto-champinones-trigueros
 variante: principal
 titulo: Revuelto de champiñones y trigueros
+titulo_corto: Revuelto de verduras
 subtitulo: Jugoso · sin leche ni nata
 categoria: Revueltos
 categoria_menu: Huevos

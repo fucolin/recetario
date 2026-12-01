@@ -4,6 +4,7 @@ id: gambas-ajillo-pasta
 familia: gambas-ajillo-pasta
 variante: principal
 titulo: Gambas al ajillo con pasta
+titulo_corto: Gambas ajillo c/pasta
 subtitulo: Con pasta preferiblemente integral
 categoria: Gambas
 categoria_menu: Mariscos

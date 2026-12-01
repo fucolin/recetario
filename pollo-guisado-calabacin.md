@@ -4,6 +4,7 @@ id: pollo-guisado-calabacin
 familia: pollo-guisado-calabacin
 variante: principal
 titulo: Pollo guisado con calabacín
+titulo_corto: Pollo guisado
 subtitulo: Con tomate, zanahoria y vino blanco
 categoria: Guisos
 categoria_menu: Guisos y asados

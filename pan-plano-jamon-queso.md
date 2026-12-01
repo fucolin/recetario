@@ -4,6 +4,7 @@ id: pan-plano-jamon-queso
 familia: pan-plano-jamon-queso
 variante: principal
 titulo: Pan plano de jamón y queso
+titulo_corto: Pan de jamón y queso
 subtitulo: Masa de yogur · sin amasado ni reposo
 categoria: Panes rellenos
 categoria_menu: Envueltos y bocados

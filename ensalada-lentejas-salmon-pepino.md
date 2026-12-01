@@ -4,6 +4,7 @@ id: ensalada-lentejas-salmon-pepino
 familia: ensalada-lentejas-salmon-pepino
 variante: principal
 titulo: Ensalada de lentejas, salmón y pepino
+titulo_corto: Ensalada de lentejas
 subtitulo: Con aliño de yogur, mostaza y eneldo
 categoria: Ensaladas de legumbres
 categoria_menu: Ensaladas

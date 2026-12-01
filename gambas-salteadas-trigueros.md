@@ -4,6 +4,7 @@ id: gambas-salteadas-trigueros
 familia: gambas-salteadas-trigueros
 variante: principal
 titulo: Gambas salteadas con trigueros
+titulo_corto: Gambas con trigueros
 subtitulo: Con ajo, en sartén
 categoria: Gambas
 categoria_menu: Mariscos

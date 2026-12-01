@@ -4,6 +4,7 @@ id: barquitas-endivia-requeson
 familia: barquitas-endivia-requeson
 variante: principal
 titulo: Barquitas de endivia con requesón
+titulo_corto: Endivias con requesón
 subtitulo: Picoteo fresco y ligero
 categoria: Combinaciones
 categoria_menu: Picoteo y guarniciones

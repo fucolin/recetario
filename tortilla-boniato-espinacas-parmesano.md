@@ -4,6 +4,7 @@ id: tortilla-boniato-espinacas-parmesano
 familia: tortilla-boniato-espinacas-parmesano
 variante: principal
 titulo: Tortilla de boniato, espinacas y parmesano
+titulo_corto: Tortilla de boniato
 subtitulo: Estilo español · sartén de 18-20 cm
 categoria: Tortillas
 categoria_menu: Huevos

@@ -4,6 +4,7 @@ id: pechuga-pavo-plancha
 familia: pechuga-pavo-plancha
 variante: principal
 titulo: Pechuga de pavo a la plancha
+titulo_corto: Pavo a la plancha
 subtitulo: Rápida y jugosa
 categoria: Carnes
 categoria_menu: Carnes exprés

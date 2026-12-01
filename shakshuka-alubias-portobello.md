@@ -4,6 +4,7 @@ id: shakshuka-alubias-portobello
 familia: shakshuka-alubias-portobello
 variante: principal
 titulo: Shakshuka de alubias y portobello
+titulo_corto: Shakshuka de alubias
 subtitulo: Huevos, tomates cherry y feta · en una sartén
 categoria: Legumbres con huevo
 categoria_menu: Legumbres

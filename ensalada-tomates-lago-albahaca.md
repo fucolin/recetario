@@ -4,6 +4,7 @@ id: ensalada-tomates-lago-albahaca
 familia: ensalada-tomates-lago-albahaca
 variante: principal
 titulo: Ensalada de tomates sobre un lago de albahaca
+titulo_corto: Tomate y albahaca
 subtitulo: Tomates variados con aliño de albahaca · como entrante o acompañamiento
 categoria: Preparaciones sencillas
 categoria_menu: Ensaladas

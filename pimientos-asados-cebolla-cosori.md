@@ -4,6 +4,7 @@ id: pimientos-asados-cebolla-cosori
 familia: pimientos-asados-cebolla-cosori
 variante: principal
 titulo: Pimientos asados con cebolla
+titulo_corto: Pimientos asados
 subtitulo: Cosori Dual Blaze · Veggies a 190 °C
 categoria: Verduras asadas
 categoria_menu: Picoteo y guarniciones

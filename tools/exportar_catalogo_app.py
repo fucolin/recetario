@@ -137,6 +137,10 @@ def generate(source, commit):
             category=text(d.get('categoria_menu'), 'categoría'), type=d['tipo_ficha'],
             available=True, url=ident + '.html', portions=portions, servings=servings,
             ingredients=[ingredient(i, n) for n, i in enumerate(d['ingredientes'])]))
+        if 'titulo_corto' in d:
+            short_title = text(d['titulo_corto'], 'título corto')
+            require(len(short_title) <= 24, 'Título corto demasiado largo: ' + ident)
+            rows[-1]['shortTitle'] = short_title
         if registry is not None:
             # Older web/iOS readers receive names; immutable source keeps the IDs.
             rows[-1]['shoppingMetadata'] = metadata_for_legacy_reader(d, registry)
@@ -185,7 +189,7 @@ def changes(previous, current, allow_removed=False):
                 if key == 'servings':
                     return value or ''
                 return value
-            fields = [k for k in ['title', 'category', 'type', 'available', 'url', 'servings', 'ingredients', 'firstPublishedAt']
+            fields = [k for k in ['title', 'shortTitle', 'category', 'type', 'available', 'url', 'servings', 'ingredients', 'firstPublishedAt']
                       if comparable(before[ident], k) != comparable(r, k)]
             if fields:
                 result['updated'].append(dict(id=ident, fields=fields))

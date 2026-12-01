@@ -4,6 +4,7 @@ id: ensalada-garbanzos-mango-aguacate
 familia: ensalada-garbanzos-mango-aguacate
 variante: principal
 titulo: Ensalada de garbanzos, mango y aguacate
+titulo_corto: Ensalada de garbanzos
 subtitulo: Fresca y crujiente · como plato principal
 categoria: Ensaladas
 categoria_menu: Ensaladas
