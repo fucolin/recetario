@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "sourceRepository": "fucolin/recetario",
-  "sourceCommit": "6d653874a2d41cdd7496ab27516216cdc657d2c9",
-  "sourceCommitTime": 1796116643,
-  "contentVersion": "2dbfd267bb3a9ab2a55f9ffc9cb40284ee913310fe6e3a54d508ed94c92d7308",
+  "sourceCommit": "3d1c1a3dfe971308db1f70392d68fc97f4cafbb0",
+  "sourceCommitTime": 1796121308,
+  "contentVersion": "3866e531ae6b3acbbcca802878e29a333230933e2f3f6a51d6025fd1fe552594",
   "recipes": [
     {
       "firstPublishedAt": 1791992465,
@@ -3968,7 +3968,7 @@
           }
         }
       ],
-      "shortTitle": "Lentejas con verduras",
+      "shortTitle": "Lentejas con calabaza",
       "shoppingMetadata": {
         "ingredientes_basicos": [
           "lentejas cocidas en conserva",
