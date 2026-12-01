@@ -1,11 +1,12 @@
 {
   "schemaVersion": 1,
   "sourceRepository": "fucolin/recetario",
-  "sourceCommit": "c577350aa825c237279e1f291f98304d3599db35",
-  "sourceCommitTime": 1792964392,
-  "contentVersion": "3c1c40e4a91899a3c25e905338c55732783e54f64208a37d01caaa3249261f08",
+  "sourceCommit": "6d653874a2d41cdd7496ab27516216cdc657d2c9",
+  "sourceCommitTime": 1796116643,
+  "contentVersion": "2dbfd267bb3a9ab2a55f9ffc9cb40284ee913310fe6e3a54d508ed94c92d7308",
   "recipes": [
     {
+      "firstPublishedAt": 1791992465,
       "id": "barquitas-endivia-requeson",
       "title": "Barquitas de endivia con requesón",
       "category": "Picoteo y guarniciones",
@@ -31,7 +32,9 @@
             "nombre": "endivia",
             "cantidad": 1,
             "unidad": "unidad",
-            "nota": "6-8 hojas"
+            "nota": "6-8 hojas",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000025"
           }
         },
         {
@@ -47,10 +50,206 @@
             "nombre": "requesón",
             "cantidad": 100,
             "unidad": "g",
-            "producto_preferido": "requeson-loran"
+            "producto_preferido": "requeson-loran",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000065"
           }
         }
-      ]
+      ],
+      "shortTitle": "Endivias con requesón",
+      "shoppingMetadata": {
+        "ingredientes_basicos": [
+          "endivia",
+          "requesón"
+        ],
+        "ingredientes_basicos_opciones": [
+          {
+            "tipo": "opcional",
+            "ingredientes": [
+              "Nueces"
+            ],
+            "nota": "Solo en el aderezo Crujiente; elegir una opción de aderezo."
+          }
+        ],
+        "condimentos_opciones": [
+          {
+            "origen": "opciones_aderezo[0].ingredientes[0]",
+            "nombre": "pimienta negra",
+            "es_condimento": true,
+            "condicion": "Solo en el aderezo Fresco.",
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000059"
+          },
+          {
+            "origen": "opciones_aderezo[0].ingredientes[1]",
+            "nombre": "limón",
+            "es_condimento": true,
+            "condicion": "Solo en el aderezo Fresco.",
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000042"
+          },
+          {
+            "origen": "opciones_aderezo[0].ingredientes[2]",
+            "nombre": "cebollino",
+            "es_condimento": true,
+            "condicion": "Solo en el aderezo Fresco.",
+            "tipo_condimento": "hierbas_aromaticas",
+            "catalogo_ref": "cm-ing-000019"
+          },
+          {
+            "origen": "opciones_aderezo[1].ingredientes[0]",
+            "nombre": "aceite de oliva virgen extra",
+            "es_condimento": true,
+            "condicion": "Solo en el aderezo Mediterráneo.",
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000001"
+          },
+          {
+            "origen": "opciones_aderezo[1].ingredientes[1]",
+            "nombre": "pimentón ahumado",
+            "es_condimento": true,
+            "condicion": "Solo en el aderezo Mediterráneo.",
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000057"
+          },
+          {
+            "origen": "opciones_aderezo[2].ingredientes[0]",
+            "nombre": "aceite de oliva virgen extra",
+            "es_condimento": true,
+            "condicion": "Solo en el aderezo Aromático.",
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000001"
+          },
+          {
+            "origen": "opciones_aderezo[2].ingredientes[1]",
+            "nombre": "zaatar",
+            "es_condimento": true,
+            "condicion": "Solo en el aderezo Aromático.",
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000076"
+          },
+          {
+            "origen": "opciones_aderezo[3].ingredientes[0]",
+            "nombre": "nueces",
+            "es_condimento": false,
+            "condicion": "Solo en el aderezo Crujiente.",
+            "catalogo_ref": "cm-ing-000045"
+          },
+          {
+            "origen": "opciones_aderezo[3].ingredientes[1]",
+            "nombre": "limón",
+            "es_condimento": true,
+            "condicion": "Solo en el aderezo Crujiente.",
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000042"
+          },
+          {
+            "origen": "opciones_aderezo[3].ingredientes[2]",
+            "nombre": "pimienta negra",
+            "es_condimento": true,
+            "condicion": "Solo en el aderezo Crujiente.",
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000059"
+          }
+        ]
+      },
+      "catalogueMetadata": {
+        "esquema": "recetario-1.1",
+        "ingredientes_basicos": [
+          "cm-ing-000025",
+          "cm-ing-000065"
+        ],
+        "ingredientes_basicos_opciones": [
+          {
+            "tipo": "opcional",
+            "ingredientes": [
+              "cm-ing-000045"
+            ],
+            "nota": "Solo en el aderezo Crujiente; elegir una opción de aderezo."
+          }
+        ],
+        "condimentos_opciones": [
+          {
+            "origen": "opciones_aderezo[0].ingredientes[0]",
+            "nombre": "pimienta negra",
+            "es_condimento": true,
+            "condicion": "Solo en el aderezo Fresco.",
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000059"
+          },
+          {
+            "origen": "opciones_aderezo[0].ingredientes[1]",
+            "nombre": "limón",
+            "es_condimento": true,
+            "condicion": "Solo en el aderezo Fresco.",
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000042"
+          },
+          {
+            "origen": "opciones_aderezo[0].ingredientes[2]",
+            "nombre": "cebollino",
+            "es_condimento": true,
+            "condicion": "Solo en el aderezo Fresco.",
+            "tipo_condimento": "hierbas_aromaticas",
+            "catalogo_ref": "cm-ing-000019"
+          },
+          {
+            "origen": "opciones_aderezo[1].ingredientes[0]",
+            "nombre": "aceite de oliva virgen extra",
+            "es_condimento": true,
+            "condicion": "Solo en el aderezo Mediterráneo.",
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000001"
+          },
+          {
+            "origen": "opciones_aderezo[1].ingredientes[1]",
+            "nombre": "pimentón ahumado",
+            "es_condimento": true,
+            "condicion": "Solo en el aderezo Mediterráneo.",
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000057"
+          },
+          {
+            "origen": "opciones_aderezo[2].ingredientes[0]",
+            "nombre": "aceite de oliva virgen extra",
+            "es_condimento": true,
+            "condicion": "Solo en el aderezo Aromático.",
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000001"
+          },
+          {
+            "origen": "opciones_aderezo[2].ingredientes[1]",
+            "nombre": "zaatar",
+            "es_condimento": true,
+            "condicion": "Solo en el aderezo Aromático.",
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000076"
+          },
+          {
+            "origen": "opciones_aderezo[3].ingredientes[0]",
+            "nombre": "nueces",
+            "es_condimento": false,
+            "condicion": "Solo en el aderezo Crujiente.",
+            "catalogo_ref": "cm-ing-000045"
+          },
+          {
+            "origen": "opciones_aderezo[3].ingredientes[1]",
+            "nombre": "limón",
+            "es_condimento": true,
+            "condicion": "Solo en el aderezo Crujiente.",
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000042"
+          },
+          {
+            "origen": "opciones_aderezo[3].ingredientes[2]",
+            "nombre": "pimienta negra",
+            "es_condimento": true,
+            "condicion": "Solo en el aderezo Crujiente.",
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000059"
+          }
+        ]
+      }
     },
     {
       "id": "bol-brotes-trigo-sarraceno",
@@ -64,6 +263,7 @@
       "ingredients": []
     },
     {
+      "firstPublishedAt": 1792279064,
       "id": "burrito-frijoles-negros",
       "title": "Burrito de frijoles negros",
       "category": "Envueltos y bocados",
@@ -90,7 +290,9 @@
             "cantidad": 1,
             "unidad": "lata",
             "nota": "410 g de contenido total, incluida la salsa; ya llevan cebolla, pimientos, aceite, sal y especias",
-            "producto_preferido": "frijoles-negros-guisados-gusto-pan"
+            "producto_preferido": "frijoles-negros-guisados-gusto-pan",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000028"
           }
         },
         {
@@ -106,7 +308,9 @@
             "nombre": "quinoa",
             "cantidad": 50,
             "unidad": "g",
-            "nota": "en seco"
+            "nota": "en seco",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000064"
           }
         },
         {
@@ -122,7 +326,9 @@
             "nombre": "edamame desgranado",
             "cantidad_min": 80,
             "cantidad_max": 100,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000024"
           }
         },
         {
@@ -137,7 +343,9 @@
           "source": {
             "nombre": "champiñones",
             "cantidad": 100,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000020"
           }
         },
         {
@@ -153,7 +361,9 @@
             "nombre": "aguacate",
             "cantidad": 1,
             "unidad": "unidad",
-            "nota": "mediano"
+            "nota": "mediano",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000004"
           }
         },
         {
@@ -169,7 +379,9 @@
             "nombre": "tortillas de trigo",
             "cantidad": 2,
             "unidad": "unidades",
-            "nota": "grandes, de unos 30 cm; integrales si te gustan. Con tortillas más pequeñas, repartir el relleno entre 4"
+            "nota": "grandes, de unos 30 cm; integrales si te gustan. Con tortillas más pequeñas, repartir el relleno entre 4",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000071"
           }
         },
         {
@@ -185,7 +397,10 @@
             "nombre": "aceite de oliva virgen extra",
             "cantidad": 1,
             "unidad": "cucharadita",
-            "nota": "para saltear los champiñones"
+            "nota": "para saltear los champiñones",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000001"
           }
         },
         {
@@ -202,7 +417,10 @@
             "cantidad_min": 1,
             "cantidad_max": 2,
             "unidad": "cucharaditas",
-            "nota": "ajustable al gusto"
+            "nota": "ajustable al gusto",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000041"
           }
         },
         {
@@ -217,7 +435,10 @@
           "source": {
             "nombre": "comino molido",
             "nota": "una pizca, solo después de probar",
-            "opcional": true
+            "opcional": true,
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000021"
           }
         },
         {
@@ -234,12 +455,55 @@
             "cantidad": 2,
             "unidad": "cucharadas",
             "nota": "bien escurrido",
-            "opcional": true
+            "opcional": true,
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000056"
           }
         }
-      ]
+      ],
+      "shortTitle": "Burrito de frijoles",
+      "shoppingMetadata": {
+        "ingredientes_basicos": [
+          "frijoles negros guisados",
+          "quinoa",
+          "edamame desgranado",
+          "champiñones",
+          "aguacate",
+          "tortillas de trigo"
+        ],
+        "ingredientes_basicos_opciones": [
+          {
+            "tipo": "opcional",
+            "ingredientes": [
+              "pico de gallo"
+            ],
+            "nota": "Relleno opcional, bien escurrido."
+          }
+        ]
+      },
+      "catalogueMetadata": {
+        "esquema": "recetario-1.1",
+        "ingredientes_basicos": [
+          "cm-ing-000028",
+          "cm-ing-000064",
+          "cm-ing-000024",
+          "cm-ing-000020",
+          "cm-ing-000004",
+          "cm-ing-000071"
+        ],
+        "ingredientes_basicos_opciones": [
+          {
+            "tipo": "opcional",
+            "ingredientes": [
+              "cm-ing-000056"
+            ],
+            "nota": "Relleno opcional, bien escurrido."
+          }
+        ]
+      }
     },
     {
+      "firstPublishedAt": 1791991650,
       "id": "canonigos-champinones-cherrys-feta",
       "title": "Canónigos con champiñones, cherrys y feta",
       "category": "Picoteo y guarniciones",
@@ -265,7 +529,9 @@
             "nombre": "champiñones",
             "cantidad_min": 100,
             "cantidad_max": 120,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000020"
           }
         },
         {
@@ -280,7 +546,9 @@
           "source": {
             "nombre": "tomates cherry",
             "cantidad": 100,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000130"
           }
         },
         {
@@ -296,7 +564,9 @@
             "nombre": "canónigos",
             "cantidad_min": 40,
             "cantidad_max": 50,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000017"
           }
         },
         {
@@ -311,7 +581,9 @@
           "source": {
             "nombre": "queso feta",
             "cantidad": 30,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000122"
           }
         },
         {
@@ -326,12 +598,15 @@
           "source": {
             "nombre": "aceite de oliva virgen extra",
             "cantidad": 1,
-            "unidad": "cucharadita"
+            "unidad": "cucharadita",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000001"
           }
         },
         {
           "index": 5,
-          "name": "sal y pimienta negra",
+          "name": "sal",
           "quantity": "",
           "note": "al gusto",
           "alternative": "",
@@ -339,13 +614,52 @@
           "optional": false,
           "group": "",
           "source": {
-            "nombre": "sal y pimienta negra",
-            "nota": "al gusto"
+            "nombre": "sal",
+            "nota": "al gusto",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000066"
+          }
+        },
+        {
+          "index": 6,
+          "name": "pimienta negra",
+          "quantity": "",
+          "note": "al gusto",
+          "alternative": "",
+          "pantry": true,
+          "optional": false,
+          "group": "",
+          "source": {
+            "nombre": "pimienta negra",
+            "nota": "al gusto",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000059"
           }
         }
-      ]
+      ],
+      "shortTitle": "Ensalada de canónigos",
+      "shoppingMetadata": {
+        "ingredientes_basicos": [
+          "canónigos",
+          "champiñones",
+          "tomates cherry",
+          "queso feta"
+        ]
+      },
+      "catalogueMetadata": {
+        "esquema": "recetario-1.1",
+        "ingredientes_basicos": [
+          "cm-ing-000017",
+          "cm-ing-000020",
+          "cm-ing-000130",
+          "cm-ing-000122"
+        ]
+      }
     },
     {
+      "firstPublishedAt": 1792168517,
       "id": "crema-aprovechamiento-marisa",
       "title": "Crema de aprovechamiento",
       "category": "Purés",
@@ -371,7 +685,9 @@
             "nombre": "puerro",
             "cantidad": 200,
             "unidad": "g",
-            "nota": "limpio"
+            "nota": "limpio",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000062"
           }
         },
         {
@@ -387,7 +703,10 @@
             "nombre": "aceite de oliva",
             "cantidad": 40,
             "unidad": "g",
-            "nota": "para sofreír el puerro"
+            "nota": "para sofreír el puerro",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000001"
           }
         },
         {
@@ -404,7 +723,9 @@
             "cantidad_min": 500,
             "cantidad_max": 600,
             "unidad": "g",
-            "nota": "las que haya por casa; peso preparado, además del puerro"
+            "nota": "las que haya por casa; peso preparado, además del puerro",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000072"
           }
         },
         {
@@ -412,7 +733,7 @@
           "name": "agua o caldo de pollo",
           "quantity": "500–600 g",
           "note": "empezar con 500 g y ajustar la textura al final",
-          "alternative": "",
+          "alternative": "agua; caldo de pollo",
           "pantry": true,
           "optional": false,
           "group": "",
@@ -421,7 +742,21 @@
             "cantidad_min": 500,
             "cantidad_max": 600,
             "unidad": "g",
-            "nota": "empezar con 500 g y ajustar la textura al final"
+            "nota": "empezar con 500 g y ajustar la textura al final",
+            "seleccion": "una",
+            "alternativas": [
+              {
+                "nombre": "agua",
+                "catalogo_ref": "cm-ing-000002",
+                "es_condimento": false
+              },
+              {
+                "nombre": "caldo de pollo",
+                "catalogo_ref": "cm-ing-000016",
+                "es_condimento": true,
+                "tipo_condimento": "fondos_para_cocinar"
+              }
+            ]
           }
         },
         {
@@ -435,12 +770,93 @@
           "group": "",
           "source": {
             "nombre": "sal",
-            "nota": "al gusto; probar antes si el caldo ya lleva sal"
+            "nota": "al gusto; probar antes si el caldo ya lleva sal",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000066"
           }
         }
-      ]
+      ],
+      "shoppingMetadata": {
+        "ingredientes_basicos": [
+          "puerro",
+          "verduras variadas"
+        ],
+        "ingredientes_basicos_opciones": [
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "Zanahorias",
+              "Calabaza",
+              "Calabacín",
+              "Boniato"
+            ],
+            "sustituye": [
+              "verduras variadas"
+            ],
+            "nota": "Ejemplo de mezcla de Marisa, no una composición fija ni ingredientes adicionales."
+          }
+        ],
+        "condimentos_opciones": [
+          {
+            "origen": "ingredientes[3].nombre",
+            "nombre": "agua",
+            "es_condimento": false,
+            "condicion": "Si se elige agua, no es condimento.",
+            "catalogo_ref": "cm-ing-000002"
+          },
+          {
+            "origen": "ingredientes[3].nombre",
+            "nombre": "caldo de pollo",
+            "es_condimento": true,
+            "tipo_condimento": "fondos_para_cocinar",
+            "condicion": "Solo si se elige caldo en lugar de agua.",
+            "catalogo_ref": "cm-ing-000016"
+          }
+        ]
+      },
+      "catalogueMetadata": {
+        "esquema": "recetario-1.1",
+        "ingredientes_basicos": [
+          "cm-ing-000062",
+          "cm-ing-000072"
+        ],
+        "ingredientes_basicos_opciones": [
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "cm-ing-000077",
+              "cm-ing-000015",
+              "cm-ing-000014",
+              "cm-ing-000011"
+            ],
+            "sustituye": [
+              "cm-ing-000072"
+            ],
+            "nota": "Ejemplo de mezcla de Marisa, no una composición fija ni ingredientes adicionales."
+          }
+        ],
+        "condimentos_opciones": [
+          {
+            "origen": "ingredientes[3].nombre",
+            "nombre": "agua",
+            "es_condimento": false,
+            "condicion": "Si se elige agua, no es condimento.",
+            "catalogo_ref": "cm-ing-000002"
+          },
+          {
+            "origen": "ingredientes[3].nombre",
+            "nombre": "caldo de pollo",
+            "es_condimento": true,
+            "tipo_condimento": "fondos_para_cocinar",
+            "condicion": "Solo si se elige caldo en lugar de agua.",
+            "catalogo_ref": "cm-ing-000016"
+          }
+        ]
+      }
     },
     {
+      "firstPublishedAt": 1792943123,
       "id": "crema-calabacin",
       "title": "Crema de calabacín",
       "category": "Purés",
@@ -465,7 +881,9 @@
           "source": {
             "nombre": "calabacín",
             "cantidad": 600,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000014"
           }
         },
         {
@@ -480,7 +898,10 @@
           "source": {
             "nombre": "ajo",
             "cantidad": 2,
-            "unidad": "dientes"
+            "unidad": "dientes",
+            "es_condimento": true,
+            "tipo_condimento": "aromaticos_frescos",
+            "catalogo_ref": "cm-ing-000005"
           }
         },
         {
@@ -495,7 +916,9 @@
           "source": {
             "nombre": "quesitos",
             "cantidad": 2,
-            "unidad": "unidades"
+            "unidad": "unidades",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000117"
           }
         },
         {
@@ -511,7 +934,10 @@
             "nombre": "aceite de oliva",
             "cantidad": 1,
             "unidad": "cucharada",
-            "equivalencia_ml": 15
+            "equivalencia_ml": 15,
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000001"
           }
         },
         {
@@ -527,7 +953,9 @@
             "nombre": "agua",
             "cantidad": 100,
             "unidad": "ml",
-            "nota": "aproximadamente"
+            "nota": "aproximadamente",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000002"
           }
         },
         {
@@ -542,7 +970,10 @@
           "source": {
             "nombre": "pastilla de caldo vegetal",
             "cantidad": 0.5,
-            "unidad": "unidad"
+            "unidad": "unidad",
+            "es_condimento": true,
+            "tipo_condimento": "fondos_para_cocinar",
+            "catalogo_ref": "cm-ing-000108"
           }
         },
         {
@@ -557,12 +988,29 @@
           "source": {
             "nombre": "pimienta",
             "opcional": true,
-            "nota": "al gusto"
+            "nota": "al gusto",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000059"
           }
         }
-      ]
+      ],
+      "shoppingMetadata": {
+        "ingredientes_basicos": [
+          "calabacín",
+          "quesitos"
+        ]
+      },
+      "catalogueMetadata": {
+        "esquema": "recetario-1.1",
+        "ingredientes_basicos": [
+          "cm-ing-000014",
+          "cm-ing-000117"
+        ]
+      }
     },
     {
+      "firstPublishedAt": 1791998226,
       "id": "ensalada-garbanzos-mango-aguacate",
       "title": "Ensalada de garbanzos, mango y aguacate",
       "category": "Ensaladas",
@@ -588,7 +1036,9 @@
             "nombre": "garbanzos cocidos",
             "cantidad": 400,
             "unidad": "g",
-            "nota": "peso escurrido"
+            "nota": "peso escurrido",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000031"
           }
         },
         {
@@ -603,7 +1053,9 @@
           "source": {
             "nombre": "tomates cherry",
             "cantidad": 150,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000130"
           }
         },
         {
@@ -619,7 +1071,9 @@
             "nombre": "pepino",
             "cantidad": 150,
             "unidad": "g",
-            "nota": "aproximadamente medio pepino mediano"
+            "nota": "aproximadamente medio pepino mediano",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000111"
           }
         },
         {
@@ -635,7 +1089,9 @@
             "nombre": "mango",
             "cantidad": 150,
             "unidad": "g",
-            "nota": "pelado y sin hueso; maduro pero firme"
+            "nota": "pelado y sin hueso; maduro pero firme",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000043"
           }
         },
         {
@@ -651,7 +1107,9 @@
             "nombre": "aguacate",
             "cantidad": 1,
             "unidad": "unidad",
-            "nota": "mediano"
+            "nota": "mediano",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000004"
           }
         },
         {
@@ -666,7 +1124,10 @@
           "source": {
             "nombre": "aceite de oliva virgen extra",
             "cantidad": 1,
-            "unidad": "cucharada"
+            "unidad": "cucharada",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000001"
           }
         },
         {
@@ -682,7 +1143,10 @@
             "nombre": "zumo de limón",
             "cantidad": 1,
             "unidad": "cucharada",
-            "nota": "ajustable al gusto"
+            "nota": "ajustable al gusto",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000042"
           }
         },
         {
@@ -696,12 +1160,36 @@
           "group": "",
           "source": {
             "nombre": "sal",
-            "nota": "al gusto"
+            "nota": "al gusto",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000066"
           }
         }
-      ]
+      ],
+      "shortTitle": "Ensalada de garbanzos",
+      "shoppingMetadata": {
+        "ingredientes_basicos": [
+          "garbanzos cocidos",
+          "tomates cherry",
+          "pepino",
+          "mango",
+          "aguacate"
+        ]
+      },
+      "catalogueMetadata": {
+        "esquema": "recetario-1.1",
+        "ingredientes_basicos": [
+          "cm-ing-000031",
+          "cm-ing-000130",
+          "cm-ing-000111",
+          "cm-ing-000043",
+          "cm-ing-000004"
+        ]
+      }
     },
     {
+      "firstPublishedAt": 1792272833,
       "id": "ensalada-lentejas-salmon-pepino",
       "title": "Ensalada de lentejas, salmón y pepino",
       "category": "Ensaladas",
@@ -727,7 +1215,9 @@
             "nombre": "lentejas cocidas",
             "cantidad": 300,
             "unidad": "g",
-            "nota": "peso escurrido; 1 bote"
+            "nota": "peso escurrido; 1 bote",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000040"
           }
         },
         {
@@ -742,7 +1232,9 @@
           "source": {
             "nombre": "salmón ahumado",
             "cantidad": 100,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000067"
           }
         },
         {
@@ -759,7 +1251,9 @@
             "cantidad": 0.5,
             "unidad": "unidad",
             "peso_aprox_g": 100,
-            "nota": "aproximadamente"
+            "nota": "aproximadamente",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000111"
           }
         },
         {
@@ -776,7 +1270,9 @@
             "cantidad": 0.5,
             "unidad": "unidad",
             "peso_aprox_g": 60,
-            "nota": "unas 2 cucharadas"
+            "nota": "unas 2 cucharadas",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000075"
           }
         },
         {
@@ -791,7 +1287,10 @@
           "source": {
             "nombre": "mostaza",
             "cantidad": 1,
-            "unidad": "cucharadita"
+            "unidad": "cucharadita",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000105"
           }
         },
         {
@@ -806,7 +1305,10 @@
           "source": {
             "nombre": "zumo de limón",
             "cantidad": 1,
-            "unidad": "cucharadita"
+            "unidad": "cucharadita",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000042"
           }
         },
         {
@@ -820,7 +1322,10 @@
           "group": "",
           "source": {
             "nombre": "eneldo fresco",
-            "nota": "unas ramitas"
+            "nota": "unas ramitas",
+            "es_condimento": true,
+            "tipo_condimento": "hierbas_aromaticas",
+            "catalogo_ref": "cm-ing-000093"
           }
         },
         {
@@ -834,12 +1339,34 @@
           "group": "",
           "source": {
             "nombre": "sal",
-            "opcional": true
+            "opcional": true,
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000066"
           }
         }
-      ]
+      ],
+      "shortTitle": "Ensalada de lentejas",
+      "shoppingMetadata": {
+        "ingredientes_basicos": [
+          "lentejas cocidas",
+          "salmón ahumado",
+          "pepino",
+          "yogur natural sin azúcar"
+        ]
+      },
+      "catalogueMetadata": {
+        "esquema": "recetario-1.1",
+        "ingredientes_basicos": [
+          "cm-ing-000040",
+          "cm-ing-000067",
+          "cm-ing-000111",
+          "cm-ing-000075"
+        ]
+      }
     },
     {
+      "firstPublishedAt": 1791998226,
       "id": "ensalada-salmon-ahumado-mango-aguacate",
       "title": "Ensalada de salmón ahumado, mango y aguacate",
       "category": "Ensaladas",
@@ -865,7 +1392,9 @@
             "nombre": "canónigos",
             "cantidad": 100,
             "unidad": "g",
-            "nota": "o mezcla de lechugas y espinacas tiernas"
+            "nota": "o mezcla de lechugas y espinacas tiernas",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000017"
           }
         },
         {
@@ -880,7 +1409,9 @@
           "source": {
             "nombre": "salmón ahumado",
             "cantidad": 150,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000067"
           }
         },
         {
@@ -896,7 +1427,9 @@
             "nombre": "mango",
             "cantidad": 150,
             "unidad": "g",
-            "nota": "pelado y sin hueso; maduro pero firme"
+            "nota": "pelado y sin hueso; maduro pero firme",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000043"
           }
         },
         {
@@ -912,7 +1445,9 @@
             "nombre": "aguacate",
             "cantidad": 1,
             "unidad": "unidad",
-            "nota": "mediano"
+            "nota": "mediano",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000004"
           }
         },
         {
@@ -927,7 +1462,10 @@
           "source": {
             "nombre": "aceite de oliva virgen extra",
             "cantidad": 1,
-            "unidad": "cucharada"
+            "unidad": "cucharada",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000001"
           }
         },
         {
@@ -943,7 +1481,10 @@
             "nombre": "zumo de limón",
             "cantidad": 1,
             "unidad": "cucharada",
-            "nota": "ajustable al gusto"
+            "nota": "ajustable al gusto",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000042"
           }
         },
         {
@@ -957,7 +1498,10 @@
           "group": "",
           "source": {
             "nombre": "pimienta negra",
-            "nota": "al gusto"
+            "nota": "al gusto",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000059"
           }
         },
         {
@@ -972,10 +1516,57 @@
           "source": {
             "nombre": "sal",
             "nota": "solo si hace falta después de probar",
-            "opcional": true
+            "opcional": true,
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000066"
           }
         }
-      ]
+      ],
+      "shortTitle": "Ensalada de salmón",
+      "shoppingMetadata": {
+        "ingredientes_basicos": [
+          "canónigos",
+          "salmón ahumado",
+          "mango",
+          "aguacate"
+        ],
+        "ingredientes_basicos_opciones": [
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "Lechuga",
+              "Espinacas"
+            ],
+            "sustituye": [
+              "canónigos"
+            ],
+            "nota": "Mezcla de lechugas y espinacas tiernas indicada en la ficha."
+          }
+        ]
+      },
+      "catalogueMetadata": {
+        "esquema": "recetario-1.1",
+        "ingredientes_basicos": [
+          "cm-ing-000017",
+          "cm-ing-000067",
+          "cm-ing-000043",
+          "cm-ing-000004"
+        ],
+        "ingredientes_basicos_opciones": [
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "cm-ing-000039",
+              "cm-ing-000026"
+            ],
+            "sustituye": [
+              "cm-ing-000017"
+            ],
+            "nota": "Mezcla de lechugas y espinacas tiernas indicada en la ficha."
+          }
+        ]
+      }
     },
     {
       "id": "ensalada-tomate-mozzarella",
@@ -1000,6 +1591,7 @@
       "ingredients": []
     },
     {
+      "firstPublishedAt": 1792060865,
       "id": "ensalada-tomates-lago-albahaca",
       "title": "Ensalada de tomates sobre un lago de albahaca",
       "category": "Ensaladas",
@@ -1026,7 +1618,9 @@
             "nombre": "tomates",
             "cantidad": 500,
             "unidad": "g",
-            "nota": "sabrosos; combinar variedades si apetece"
+            "nota": "sabrosos; combinar variedades si apetece",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000069"
           }
         },
         {
@@ -1042,7 +1636,9 @@
             "nombre": "hojas de albahaca fresca",
             "cantidad": 15,
             "unidad": "g",
-            "nota": "sin los tallos gruesos"
+            "nota": "sin los tallos gruesos",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000080"
           }
         },
         {
@@ -1058,7 +1654,10 @@
             "nombre": "aceite de oliva virgen extra",
             "cantidad": 30,
             "unidad": "ml",
-            "nota": "2 cucharadas"
+            "nota": "2 cucharadas",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000001"
           }
         },
         {
@@ -1074,7 +1673,10 @@
             "nombre": "zumo de limón",
             "cantidad": 10,
             "unidad": "ml",
-            "nota": "2 cucharaditas; ajustar al gusto"
+            "nota": "2 cucharaditas; ajustar al gusto",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000042"
           }
         },
         {
@@ -1082,14 +1684,28 @@
           "name": "rúcula o brotes tiernos",
           "quantity": "20 g",
           "note": "",
-          "alternative": "",
+          "alternative": "rúcula; brotes tiernos",
           "pantry": false,
           "optional": false,
           "group": "",
           "source": {
             "nombre": "rúcula o brotes tiernos",
             "cantidad": 20,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "seleccion": "una",
+            "alternativas": [
+              {
+                "nombre": "rúcula",
+                "catalogo_ref": "cm-ing-000126",
+                "es_condimento": false
+              },
+              {
+                "nombre": "brotes tiernos",
+                "catalogo_ref": "cm-ing-000012",
+                "es_condimento": false
+              }
+            ]
           }
         },
         {
@@ -1103,7 +1719,10 @@
           "group": "",
           "source": {
             "nombre": "sal",
-            "nota": "al gusto"
+            "nota": "al gusto",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000066"
           }
         },
         {
@@ -1121,12 +1740,55 @@
             "cantidad_max": 2,
             "unidad": "cucharaditas",
             "nota": "solo si hace falta para triturar",
-            "opcional": true
+            "opcional": true,
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000002"
           }
         }
-      ]
+      ],
+      "shortTitle": "Tomate y albahaca",
+      "shoppingMetadata": {
+        "ingredientes_basicos": [
+          "tomates",
+          "hojas de albahaca fresca",
+          "rúcula"
+        ],
+        "ingredientes_basicos_opciones": [
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "brotes tiernos"
+            ],
+            "sustituye": [
+              "rúcula"
+            ],
+            "nota": "Alternativa de hojas indicada en la lista de ingredientes."
+          }
+        ]
+      },
+      "catalogueMetadata": {
+        "esquema": "recetario-1.1",
+        "ingredientes_basicos": [
+          "cm-ing-000069",
+          "cm-ing-000080",
+          "cm-ing-000126"
+        ],
+        "ingredientes_basicos_opciones": [
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "cm-ing-000012"
+            ],
+            "sustituye": [
+              "cm-ing-000126"
+            ],
+            "nota": "Alternativa de hojas indicada en la lista de ingredientes."
+          }
+        ]
+      }
     },
     {
+      "firstPublishedAt": 1792262077,
       "id": "ensaladilla",
       "title": "Ensaladilla",
       "category": "Vegetales",
@@ -1152,7 +1814,9 @@
             "nombre": "mezcla de verduras congeladas para ensaladilla",
             "cantidad": 400,
             "unidad": "g",
-            "nota": "revisar si incluye patata; solo si lo especifica en las pautas nutricionales"
+            "nota": "revisar si incluye patata; solo si lo especifica en las pautas nutricionales",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000104"
           }
         },
         {
@@ -1168,7 +1832,9 @@
             "nombre": "atún al natural",
             "cantidad": 80,
             "unidad": "g",
-            "nota": "peso escurrido"
+            "nota": "peso escurrido",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000082"
           }
         },
         {
@@ -1183,7 +1849,9 @@
           "source": {
             "nombre": "huevo",
             "cantidad": 2,
-            "unidad": "unidades"
+            "unidad": "unidades",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000033"
           }
         },
         {
@@ -1198,7 +1866,9 @@
           "source": {
             "nombre": "queso fresco batido natural",
             "cantidad": 60,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000123"
           }
         },
         {
@@ -1213,7 +1883,10 @@
           "source": {
             "nombre": "aceite de oliva virgen extra",
             "cantidad": 10,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000001"
           }
         },
         {
@@ -1221,7 +1894,7 @@
           "name": "zumo de limón o vinagre",
           "quantity": "10 ml",
           "note": "",
-          "alternative": "",
+          "alternative": "limón; vinagre",
           "pantry": true,
           "optional": false,
           "group": "",
@@ -1229,7 +1902,24 @@
             "nombre": "zumo de limón o vinagre",
             "cantidad": 10,
             "unidad": "ml",
-            "cantidad_max": 15
+            "cantidad_max": 15,
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "seleccion": "una",
+            "alternativas": [
+              {
+                "nombre": "limón",
+                "catalogo_ref": "cm-ing-000042",
+                "es_condimento": true,
+                "tipo_condimento": "aceites_acidos_y_salsas"
+              },
+              {
+                "nombre": "vinagre",
+                "catalogo_ref": "cm-ing-000073",
+                "es_condimento": true,
+                "tipo_condimento": "aceites_acidos_y_salsas"
+              }
+            ]
           }
         },
         {
@@ -1245,7 +1935,9 @@
             "nombre": "pepinillos",
             "cantidad": 20,
             "unidad": "g",
-            "opcional": true
+            "opcional": true,
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000110"
           }
         },
         {
@@ -1261,7 +1953,9 @@
             "nombre": "pimiento de piquillo o asado",
             "cantidad": 40,
             "unidad": "g",
-            "opcional": true
+            "opcional": true,
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000116"
           }
         },
         {
@@ -1276,10 +1970,100 @@
           "source": {
             "nombre": "sal",
             "opcional": true,
-            "nota": "solo si hace falta"
+            "nota": "solo si hace falta",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000066"
           }
         }
-      ]
+      ],
+      "shoppingMetadata": {
+        "ingredientes_basicos": [
+          "mezcla de verduras congeladas para ensaladilla",
+          "atún al natural",
+          "huevo",
+          "queso fresco batido natural"
+        ],
+        "ingredientes_basicos_opciones": [
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "Judías verdes",
+              "Zanahorias",
+              "Guisantes"
+            ],
+            "sustituye": [
+              "mezcla de verduras congeladas para ensaladilla"
+            ],
+            "nota": "Versión con verduras frescas indicada en la elaboración."
+          },
+          {
+            "tipo": "opcional",
+            "ingredientes": [
+              "Patata"
+            ],
+            "nota": "Solo si lo especifican las pautas nutricionales; forma parte de la cantidad de verduras, no se añade aparte."
+          },
+          {
+            "tipo": "opcional",
+            "ingredientes": [
+              "pepinillos"
+            ],
+            "nota": "Añadido opcional."
+          },
+          {
+            "tipo": "opcional",
+            "ingredientes": [
+              "pimiento de piquillo o asado"
+            ],
+            "nota": "Añadido opcional; elegir uno de los formatos indicados."
+          }
+        ]
+      },
+      "catalogueMetadata": {
+        "esquema": "recetario-1.1",
+        "ingredientes_basicos": [
+          "cm-ing-000104",
+          "cm-ing-000082",
+          "cm-ing-000033",
+          "cm-ing-000123"
+        ],
+        "ingredientes_basicos_opciones": [
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "cm-ing-000100",
+              "cm-ing-000077",
+              "cm-ing-000095"
+            ],
+            "sustituye": [
+              "cm-ing-000104"
+            ],
+            "nota": "Versión con verduras frescas indicada en la elaboración."
+          },
+          {
+            "tipo": "opcional",
+            "ingredientes": [
+              "cm-ing-000109"
+            ],
+            "nota": "Solo si lo especifican las pautas nutricionales; forma parte de la cantidad de verduras, no se añade aparte."
+          },
+          {
+            "tipo": "opcional",
+            "ingredientes": [
+              "cm-ing-000110"
+            ],
+            "nota": "Añadido opcional."
+          },
+          {
+            "tipo": "opcional",
+            "ingredientes": [
+              "cm-ing-000116"
+            ],
+            "nota": "Añadido opcional; elegir uno de los formatos indicados."
+          }
+        ]
+      }
     },
     {
       "id": "ensaladilla-murciana",
@@ -1304,6 +2088,7 @@
       "ingredients": []
     },
     {
+      "firstPublishedAt": 1792274793,
       "id": "fajita-francesa-pavo",
       "title": "Fajita de francesa y pavo",
       "category": "Envueltos y bocados",
@@ -1321,7 +2106,7 @@
           "name": "tortilla/piadina",
           "quantity": "1 unidad",
           "note": "grande; integral o de espelta",
-          "alternative": "",
+          "alternative": "tortillas de trigo; piadina",
           "pantry": false,
           "optional": false,
           "group": "",
@@ -1329,7 +2114,21 @@
             "nombre": "tortilla/piadina",
             "cantidad": 1,
             "unidad": "unidad",
-            "nota": "grande; integral o de espelta"
+            "nota": "grande; integral o de espelta",
+            "es_condimento": false,
+            "seleccion": "una",
+            "alternativas": [
+              {
+                "nombre": "tortillas de trigo",
+                "catalogo_ref": "cm-ing-000071",
+                "es_condimento": false
+              },
+              {
+                "nombre": "piadina",
+                "catalogo_ref": "cm-ing-000055",
+                "es_condimento": false
+              }
+            ]
           }
         },
         {
@@ -1344,7 +2143,9 @@
           "source": {
             "nombre": "huevos",
             "cantidad": 2,
-            "unidad": "unidades"
+            "unidad": "unidades",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000033"
           }
         },
         {
@@ -1352,7 +2153,7 @@
           "name": "pavo o jamón cocido",
           "quantity": "1 loncha",
           "note": "grande; mínimo 90 % de carne · Peso aprox.: 25 g",
-          "alternative": "",
+          "alternative": "pavo cocido; jamón cocido",
           "pantry": false,
           "optional": false,
           "group": "",
@@ -1362,7 +2163,21 @@
             "unidad": "loncha",
             "peso_aprox_g": 25,
             "nota": "grande; mínimo 90 % de carne",
-            "producto_preferido": "pechuga-pavo-elpozo-1954"
+            "es_condimento": false,
+            "seleccion": "una",
+            "alternativas": [
+              {
+                "nombre": "pavo cocido",
+                "catalogo_ref": "cm-ing-000053",
+                "es_condimento": false,
+                "producto_preferido": "pechuga-pavo-elpozo-1954"
+              },
+              {
+                "nombre": "jamón cocido",
+                "catalogo_ref": "cm-ing-000035",
+                "es_condimento": false
+              }
+            ]
           }
         },
         {
@@ -1378,7 +2193,9 @@
             "nombre": "queso",
             "cantidad": 1,
             "unidad": "loncha",
-            "peso_aprox_g": 20
+            "peso_aprox_g": 20,
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000063"
           }
         },
         {
@@ -1395,7 +2212,9 @@
             "cantidad": 0.5,
             "unidad": "unidad",
             "peso_aprox_g": 50,
-            "nota": "pequeño"
+            "nota": "pequeño",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000069"
           }
         },
         {
@@ -1411,7 +2230,9 @@
             "nombre": "aguacate",
             "cantidad": 0.25,
             "unidad": "unidad",
-            "nota": "mediano"
+            "nota": "mediano",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000004"
           }
         },
         {
@@ -1419,7 +2240,7 @@
           "name": "lechuga",
           "quantity": "1 hoja",
           "note": "",
-          "alternative": "un puñadito de brotes; un puñadito de canónigos",
+          "alternative": "brotes tiernos; canónigos",
           "pantry": false,
           "optional": false,
           "group": "",
@@ -1428,9 +2249,22 @@
             "cantidad": 1,
             "unidad": "hoja",
             "alternativas": [
-              "un puñadito de brotes",
-              "un puñadito de canónigos"
-            ]
+              {
+                "nombre": "brotes tiernos",
+                "catalogo_ref": "cm-ing-000012",
+                "nota": "un puñadito",
+                "es_condimento": false
+              },
+              {
+                "nombre": "canónigos",
+                "catalogo_ref": "cm-ing-000017",
+                "nota": "un puñadito",
+                "es_condimento": false
+              }
+            ],
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000039",
+            "seleccion": "una"
           }
         },
         {
@@ -1445,12 +2279,124 @@
           "source": {
             "nombre": "aceite de oliva",
             "cantidad": 0.5,
-            "unidad": "cucharadita"
+            "unidad": "cucharadita",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000001"
           }
         }
-      ]
+      ],
+      "shortTitle": "Fajita francesa y pavo",
+      "shoppingMetadata": {
+        "ingredientes_basicos": [
+          "tortillas de trigo",
+          "huevos",
+          "pavo cocido",
+          "queso",
+          "tomate",
+          "aguacate",
+          "lechuga"
+        ],
+        "ingredientes_basicos_opciones": [
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "piadina"
+            ],
+            "sustituye": [
+              "tortillas de trigo"
+            ],
+            "nota": "Elegir tortilla o piadina."
+          },
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "jamón cocido"
+            ],
+            "sustituye": [
+              "pavo cocido"
+            ],
+            "nota": "Elegir pavo o jamón cocido."
+          },
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "brotes tiernos"
+            ],
+            "sustituye": [
+              "lechuga"
+            ],
+            "nota": "Alternativa de hojas."
+          },
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "canónigos"
+            ],
+            "sustituye": [
+              "lechuga"
+            ],
+            "nota": "Alternativa de hojas."
+          }
+        ]
+      },
+      "catalogueMetadata": {
+        "esquema": "recetario-1.1",
+        "ingredientes_basicos": [
+          "cm-ing-000071",
+          "cm-ing-000033",
+          "cm-ing-000053",
+          "cm-ing-000063",
+          "cm-ing-000069",
+          "cm-ing-000004",
+          "cm-ing-000039"
+        ],
+        "ingredientes_basicos_opciones": [
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "cm-ing-000055"
+            ],
+            "sustituye": [
+              "cm-ing-000071"
+            ],
+            "nota": "Elegir tortilla o piadina."
+          },
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "cm-ing-000035"
+            ],
+            "sustituye": [
+              "cm-ing-000053"
+            ],
+            "nota": "Elegir pavo o jamón cocido."
+          },
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "cm-ing-000012"
+            ],
+            "sustituye": [
+              "cm-ing-000039"
+            ],
+            "nota": "Alternativa de hojas."
+          },
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "cm-ing-000017"
+            ],
+            "sustituye": [
+              "cm-ing-000039"
+            ],
+            "nota": "Alternativa de hojas."
+          }
+        ]
+      }
     },
     {
+      "firstPublishedAt": 1792270890,
       "id": "fajitas-salmon",
       "title": "Fajitas de salmón",
       "category": "Envueltos y bocados",
@@ -1468,7 +2414,7 @@
           "name": "tortillas/piadinas",
           "quantity": "2 unidades",
           "note": "grandes; integrales o de espelta",
-          "alternative": "",
+          "alternative": "tortillas de trigo; piadina",
           "pantry": false,
           "optional": false,
           "group": "",
@@ -1477,7 +2423,21 @@
             "cantidad": 2,
             "unidad": "unidades",
             "nota": "grandes; integrales o de espelta",
-            "producto_preferido": "piadina-espelta-biocop"
+            "producto_preferido": "piadina-espelta-biocop",
+            "es_condimento": false,
+            "seleccion": "una",
+            "alternativas": [
+              {
+                "nombre": "tortillas de trigo",
+                "catalogo_ref": "cm-ing-000071",
+                "es_condimento": false
+              },
+              {
+                "nombre": "piadina",
+                "catalogo_ref": "cm-ing-000055",
+                "es_condimento": false
+              }
+            ]
           }
         },
         {
@@ -1492,7 +2452,9 @@
           "source": {
             "nombre": "salmón ahumado",
             "cantidad": 100,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000067"
           }
         },
         {
@@ -1508,7 +2470,9 @@
             "nombre": "aguacate",
             "cantidad": 0.5,
             "unidad": "unidad",
-            "nota": "mediano"
+            "nota": "mediano",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000004"
           }
         },
         {
@@ -1523,7 +2487,9 @@
           "source": {
             "nombre": "tomate",
             "cantidad": 150,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000069"
           }
         },
         {
@@ -1538,7 +2504,9 @@
           "source": {
             "nombre": "espinacas frescas",
             "cantidad": 40,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000026"
           }
         },
         {
@@ -1553,7 +2521,9 @@
           "source": {
             "nombre": "hummus",
             "cantidad": 20,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000034"
           }
         },
         {
@@ -1561,19 +2531,101 @@
           "name": "queso crema o requesón",
           "quantity": "20 g",
           "note": "",
-          "alternative": "",
+          "alternative": "queso crema; requesón",
           "pantry": false,
           "optional": false,
           "group": "",
           "source": {
             "nombre": "queso crema o requesón",
             "cantidad": 20,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "seleccion": "una",
+            "alternativas": [
+              {
+                "nombre": "queso crema",
+                "catalogo_ref": "cm-ing-000120",
+                "es_condimento": false
+              },
+              {
+                "nombre": "requesón",
+                "catalogo_ref": "cm-ing-000065",
+                "es_condimento": false
+              }
+            ]
           }
         }
-      ]
+      ],
+      "shoppingMetadata": {
+        "ingredientes_basicos": [
+          "tortillas de trigo",
+          "salmón ahumado",
+          "aguacate",
+          "tomate",
+          "espinacas frescas",
+          "hummus",
+          "queso crema"
+        ],
+        "ingredientes_basicos_opciones": [
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "piadina"
+            ],
+            "sustituye": [
+              "tortillas de trigo"
+            ],
+            "nota": "Elegir tortilla o piadina."
+          },
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "requesón"
+            ],
+            "sustituye": [
+              "queso crema"
+            ],
+            "nota": "Elegir queso crema o requesón."
+          }
+        ]
+      },
+      "catalogueMetadata": {
+        "esquema": "recetario-1.1",
+        "ingredientes_basicos": [
+          "cm-ing-000071",
+          "cm-ing-000067",
+          "cm-ing-000004",
+          "cm-ing-000069",
+          "cm-ing-000026",
+          "cm-ing-000034",
+          "cm-ing-000120"
+        ],
+        "ingredientes_basicos_opciones": [
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "cm-ing-000055"
+            ],
+            "sustituye": [
+              "cm-ing-000071"
+            ],
+            "nota": "Elegir tortilla o piadina."
+          },
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "cm-ing-000065"
+            ],
+            "sustituye": [
+              "cm-ing-000120"
+            ],
+            "nota": "Elegir queso crema o requesón."
+          }
+        ]
+      }
     },
     {
+      "firstPublishedAt": 1792941920,
       "id": "gambas-ajillo-pasta",
       "title": "Gambas al ajillo con pasta",
       "category": "Mariscos",
@@ -1599,7 +2651,9 @@
             "nombre": "pasta seca",
             "cantidad": 100,
             "unidad": "g",
-            "nota": "preferiblemente integral; codillos u otra pasta corta"
+            "nota": "preferiblemente integral; codillos u otra pasta corta",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000052"
           }
         },
         {
@@ -1615,7 +2669,9 @@
             "nombre": "gambas crudas peladas congeladas",
             "cantidad": 250,
             "unidad": "g",
-            "nota": "peso descongelado y escurrido"
+            "nota": "peso descongelado y escurrido",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000030"
           }
         },
         {
@@ -1630,7 +2686,9 @@
           "source": {
             "nombre": "ajo",
             "cantidad": 2,
-            "unidad": "dientes"
+            "unidad": "dientes",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000005"
           }
         },
         {
@@ -1646,7 +2704,10 @@
             "nombre": "aceite de oliva",
             "cantidad": 1,
             "unidad": "cucharada",
-            "equivalencia_ml": 15
+            "equivalencia_ml": 15,
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000001"
           }
         },
         {
@@ -1662,7 +2723,10 @@
             "nombre": "guindilla pequeña",
             "cantidad": 1,
             "unidad": "unidad",
-            "opcional": true
+            "opcional": true,
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000032"
           }
         },
         {
@@ -1676,7 +2740,10 @@
           "group": "",
           "source": {
             "nombre": "sal",
-            "nota": "al gusto"
+            "nota": "al gusto",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000066"
           }
         },
         {
@@ -1693,12 +2760,31 @@
             "cantidad_min": 30,
             "cantidad_max": 60,
             "unidad": "ml",
-            "nota": "aproximadamente, según necesite"
+            "nota": "aproximadamente, según necesite",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000003"
           }
         }
-      ]
+      ],
+      "shortTitle": "Gambas ajillo c/pasta",
+      "shoppingMetadata": {
+        "ingredientes_basicos": [
+          "gambas crudas peladas congeladas",
+          "pasta seca",
+          "ajo"
+        ]
+      },
+      "catalogueMetadata": {
+        "esquema": "recetario-1.1",
+        "ingredientes_basicos": [
+          "cm-ing-000030",
+          "cm-ing-000052",
+          "cm-ing-000005"
+        ]
+      }
     },
     {
+      "firstPublishedAt": 1792924683,
       "id": "gambas-salteadas-trigueros",
       "title": "Gambas salteadas con trigueros",
       "category": "Mariscos",
@@ -1724,7 +2810,9 @@
             "nombre": "gambas crudas peladas congeladas",
             "cantidad": 250,
             "unidad": "g",
-            "nota": "peso descongelado y escurrido"
+            "nota": "peso descongelado y escurrido",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000030"
           }
         },
         {
@@ -1739,7 +2827,9 @@
           "source": {
             "nombre": "espárragos trigueros",
             "cantidad": 300,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000094"
           }
         },
         {
@@ -1754,7 +2844,10 @@
           "source": {
             "nombre": "ajo",
             "cantidad": 1,
-            "unidad": "diente"
+            "unidad": "diente",
+            "es_condimento": true,
+            "tipo_condimento": "aromaticos_frescos",
+            "catalogo_ref": "cm-ing-000005"
           }
         },
         {
@@ -1770,7 +2863,10 @@
             "nombre": "aceite de oliva",
             "cantidad": 1,
             "unidad": "cucharada",
-            "equivalencia_ml": 15
+            "equivalencia_ml": 15,
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000001"
           }
         },
         {
@@ -1784,7 +2880,10 @@
           "group": "",
           "source": {
             "nombre": "sal",
-            "nota": "al gusto"
+            "nota": "al gusto",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000066"
           }
         },
         {
@@ -1798,7 +2897,10 @@
           "group": "",
           "source": {
             "nombre": "pimienta",
-            "nota": "al gusto"
+            "nota": "al gusto",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000059"
           }
         },
         {
@@ -1813,10 +2915,65 @@
           "source": {
             "nombre": "zumo de limón",
             "cantidad": "unas gotas",
-            "opcional": true
+            "opcional": true,
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000042"
           }
         }
-      ]
+      ],
+      "shortTitle": "Gambas con trigueros",
+      "shoppingMetadata": {
+        "ingredientes_basicos": [
+          "gambas crudas peladas congeladas",
+          "espárragos trigueros"
+        ],
+        "ingredientes_basicos_opciones": [
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "Calabacín"
+            ],
+            "sustituye": [
+              "espárragos trigueros"
+            ],
+            "nota": "Versión con calabacín en bastones."
+          },
+          {
+            "tipo": "opcional",
+            "ingredientes": [
+              "Huevos"
+            ],
+            "nota": "Huevo escalfado aparte, uno por persona, al servir."
+          }
+        ]
+      },
+      "catalogueMetadata": {
+        "esquema": "recetario-1.1",
+        "ingredientes_basicos": [
+          "cm-ing-000030",
+          "cm-ing-000094"
+        ],
+        "ingredientes_basicos_opciones": [
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "cm-ing-000014"
+            ],
+            "sustituye": [
+              "cm-ing-000094"
+            ],
+            "nota": "Versión con calabacín en bastones."
+          },
+          {
+            "tipo": "opcional",
+            "ingredientes": [
+              "cm-ing-000033"
+            ],
+            "nota": "Huevo escalfado aparte, uno por persona, al servir."
+          }
+        ]
+      }
     },
     {
       "id": "gazpacho",
@@ -1830,6 +2987,7 @@
       "ingredients": []
     },
     {
+      "firstPublishedAt": 1791990245,
       "id": "hummus-zanahoria",
       "title": "Hummus con zanahoria",
       "category": "Picoteo y guarniciones",
@@ -1854,7 +3012,9 @@
           "source": {
             "nombre": "hummus",
             "cantidad": 100,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000034"
           }
         },
         {
@@ -1869,12 +3029,683 @@
           "source": {
             "nombre": "zanahoria grande",
             "cantidad": 1,
-            "unidad": "unidad"
+            "unidad": "unidad",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000077"
           }
         }
-      ]
+      ],
+      "shoppingMetadata": {
+        "ingredientes_basicos": [
+          "hummus",
+          "zanahoria grande"
+        ]
+      },
+      "catalogueMetadata": {
+        "esquema": "recetario-1.1",
+        "ingredientes_basicos": [
+          "cm-ing-000034",
+          "cm-ing-000077"
+        ]
+      }
     },
     {
+      "firstPublishedAt": 1794074811,
+      "id": "la-piadina-di-marisa",
+      "title": "La Piadina di Marisa",
+      "category": "Envueltos y bocados",
+      "type": "receta",
+      "available": true,
+      "url": "la-piadina-di-marisa.html",
+      "portions": {
+        "min": 2,
+        "max": 2
+      },
+      "servings": "2 raciones",
+      "ingredients": [
+        {
+          "index": 0,
+          "name": "piadina",
+          "quantity": "2 unidades",
+          "note": "medianas, de unos 22-25 cm",
+          "alternative": "",
+          "pantry": false,
+          "optional": false,
+          "group": "",
+          "source": {
+            "nombre": "piadina",
+            "cantidad": 2,
+            "unidad": "unidades",
+            "nota": "medianas, de unos 22-25 cm",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000055"
+          }
+        },
+        {
+          "index": 1,
+          "name": "hummus",
+          "quantity": "80 g",
+          "note": "",
+          "alternative": "",
+          "pantry": false,
+          "optional": false,
+          "group": "",
+          "source": {
+            "nombre": "hummus",
+            "cantidad": 80,
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000034"
+          }
+        },
+        {
+          "index": 2,
+          "name": "tomates cherry",
+          "quantity": "160 g",
+          "note": "",
+          "alternative": "",
+          "pantry": false,
+          "optional": false,
+          "group": "",
+          "source": {
+            "nombre": "tomates cherry",
+            "cantidad": 160,
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000130"
+          }
+        },
+        {
+          "index": 3,
+          "name": "brotes de lechuga",
+          "quantity": "40 g",
+          "note": "",
+          "alternative": "",
+          "pantry": false,
+          "optional": false,
+          "group": "",
+          "source": {
+            "nombre": "brotes de lechuga",
+            "cantidad": 40,
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000012"
+          }
+        },
+        {
+          "index": 4,
+          "name": "jamón cocido o pavo cocido",
+          "quantity": "40 g",
+          "note": "en lonchas finas; usar el que haya en casa",
+          "alternative": "jamón cocido; pavo cocido",
+          "pantry": false,
+          "optional": false,
+          "group": "",
+          "source": {
+            "nombre": "jamón cocido o pavo cocido",
+            "cantidad": 40,
+            "unidad": "g",
+            "nota": "en lonchas finas; usar el que haya en casa",
+            "es_condimento": false,
+            "seleccion": "una",
+            "alternativas": [
+              {
+                "nombre": "jamón cocido",
+                "catalogo_ref": "cm-ing-000035",
+                "es_condimento": false
+              },
+              {
+                "nombre": "pavo cocido",
+                "catalogo_ref": "cm-ing-000053",
+                "es_condimento": false
+              }
+            ]
+          }
+        },
+        {
+          "index": 5,
+          "name": "queso de cabra en lonchas",
+          "quantity": "40 g",
+          "note": "",
+          "alternative": "",
+          "pantry": false,
+          "optional": false,
+          "group": "",
+          "source": {
+            "nombre": "queso de cabra en lonchas",
+            "cantidad": 40,
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000121"
+          }
+        }
+      ],
+      "shoppingMetadata": {
+        "ingredientes_basicos": [
+          "piadina",
+          "hummus",
+          "tomates cherry",
+          "brotes de lechuga",
+          "jamón cocido o pavo cocido",
+          "queso de cabra en lonchas"
+        ],
+        "ingredientes_basicos_opciones": [
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "Pollo troceado",
+              "Calabacín",
+              "Rúcula",
+              "Yogur"
+            ],
+            "sustituye": [
+              "hummus",
+              "tomates cherry",
+              "brotes de lechuga",
+              "jamón cocido o pavo cocido",
+              "queso de cabra en lonchas"
+            ],
+            "nota": "Relleno de pollo y calabacín, con rúcula; sustituye todo el relleno principal, conservando la piadina."
+          },
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "Pollo troceado",
+              "Calabacín",
+              "Canónigos",
+              "Yogur"
+            ],
+            "sustituye": [
+              "hummus",
+              "tomates cherry",
+              "brotes de lechuga",
+              "jamón cocido o pavo cocido",
+              "queso de cabra en lonchas"
+            ],
+            "nota": "Mismo relleno de pollo y calabacín, eligiendo canónigos en lugar de rúcula."
+          },
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "hummus",
+              "Berenjena",
+              "Tomates frescos"
+            ],
+            "sustituye": [
+              "hummus",
+              "tomates cherry",
+              "brotes de lechuga",
+              "jamón cocido o pavo cocido",
+              "queso de cabra en lonchas"
+            ],
+            "nota": "Relleno de hummus y berenjena; sustituye todo el relleno principal, conservando la piadina."
+          },
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "Espinacas",
+              "Champiñones",
+              "Requesón"
+            ],
+            "sustituye": [
+              "hummus",
+              "tomates cherry",
+              "brotes de lechuga",
+              "jamón cocido o pavo cocido",
+              "queso de cabra en lonchas"
+            ],
+            "nota": "Relleno de espinacas y champiñones; sustituye todo el relleno principal, conservando la piadina."
+          },
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "Sardinillas en aceite",
+              "Pimientos asados",
+              "Rúcula"
+            ],
+            "sustituye": [
+              "hummus",
+              "tomates cherry",
+              "brotes de lechuga",
+              "jamón cocido o pavo cocido",
+              "queso de cabra en lonchas"
+            ],
+            "nota": "Relleno de sardinas y pimientos; sustituye todo el relleno principal, conservando la piadina."
+          }
+        ],
+        "condimentos_opciones": [
+          {
+            "origen": "alternativas_relleno[0].ingredientes[0].nombre",
+            "nombre": "pollo",
+            "es_condimento": false,
+            "condicion": "Solo al elegir el relleno «Pollo, calabacín y salsa de yogur»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000061"
+          },
+          {
+            "origen": "alternativas_relleno[0].ingredientes[1].nombre",
+            "nombre": "calabacín",
+            "es_condimento": false,
+            "condicion": "Solo al elegir el relleno «Pollo, calabacín y salsa de yogur»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000014"
+          },
+          {
+            "origen": "alternativas_relleno[0].ingredientes[2].nombre",
+            "nombre": "rúcula",
+            "es_condimento": false,
+            "condicion": "Solo al elegir el relleno «Pollo, calabacín y salsa de yogur»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000126"
+          },
+          {
+            "origen": "alternativas_relleno[0].ingredientes[2].alternativa.nombre",
+            "nombre": "canónigos",
+            "es_condimento": false,
+            "condicion": "Elegir canónigos en vez de rúcula dentro del relleno de pollo.",
+            "catalogo_ref": "cm-ing-000017"
+          },
+          {
+            "origen": "alternativas_relleno[0].ingredientes[3].nombre",
+            "nombre": "yogur natural",
+            "es_condimento": false,
+            "condicion": "Solo al elegir el relleno «Pollo, calabacín y salsa de yogur»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000075"
+          },
+          {
+            "origen": "alternativas_relleno[0].ingredientes[4].nombre",
+            "nombre": "aceite de oliva",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "condicion": "Solo al elegir el relleno «Pollo, calabacín y salsa de yogur»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000001"
+          },
+          {
+            "origen": "alternativas_relleno[1].ingredientes[0].nombre",
+            "nombre": "hummus",
+            "es_condimento": false,
+            "condicion": "Solo al elegir el relleno «Hummus, berenjena asada y tomate»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000034"
+          },
+          {
+            "origen": "alternativas_relleno[1].ingredientes[1].nombre",
+            "nombre": "berenjena asada",
+            "es_condimento": false,
+            "condicion": "Solo al elegir el relleno «Hummus, berenjena asada y tomate»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000083"
+          },
+          {
+            "origen": "alternativas_relleno[1].ingredientes[2].nombre",
+            "nombre": "tomate",
+            "es_condimento": false,
+            "condicion": "Solo al elegir el relleno «Hummus, berenjena asada y tomate»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000069"
+          },
+          {
+            "origen": "alternativas_relleno[1].ingredientes[3].nombre",
+            "nombre": "comino",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "condicion": "Solo al elegir el relleno «Hummus, berenjena asada y tomate»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000021"
+          },
+          {
+            "origen": "alternativas_relleno[1].ingredientes[4].nombre",
+            "nombre": "aceite de oliva",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "condicion": "Solo al elegir el relleno «Hummus, berenjena asada y tomate»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000001"
+          },
+          {
+            "origen": "alternativas_relleno[2].ingredientes[0].nombre",
+            "nombre": "espinacas",
+            "es_condimento": false,
+            "condicion": "Solo al elegir el relleno «Espinacas, champiñones y requesón»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000026"
+          },
+          {
+            "origen": "alternativas_relleno[2].ingredientes[1].nombre",
+            "nombre": "champiñones",
+            "es_condimento": false,
+            "condicion": "Solo al elegir el relleno «Espinacas, champiñones y requesón»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000020"
+          },
+          {
+            "origen": "alternativas_relleno[2].ingredientes[2].nombre",
+            "nombre": "requesón",
+            "es_condimento": false,
+            "condicion": "Solo al elegir el relleno «Espinacas, champiñones y requesón»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000065"
+          },
+          {
+            "origen": "alternativas_relleno[2].ingredientes[3].nombre",
+            "nombre": "aceite de oliva",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "condicion": "Solo al elegir el relleno «Espinacas, champiñones y requesón»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000001"
+          },
+          {
+            "origen": "alternativas_relleno[2].ingredientes[4].nombre",
+            "nombre": "pimienta",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "condicion": "Solo al elegir el relleno «Espinacas, champiñones y requesón»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000059"
+          },
+          {
+            "origen": "alternativas_relleno[3].ingredientes[0].nombre",
+            "nombre": "sardinas en conserva",
+            "es_condimento": false,
+            "condicion": "Solo al elegir el relleno «Sardinas, pimientos asados y rúcula»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000129"
+          },
+          {
+            "origen": "alternativas_relleno[3].ingredientes[1].nombre",
+            "nombre": "pimientos asados",
+            "es_condimento": false,
+            "condicion": "Solo al elegir el relleno «Sardinas, pimientos asados y rúcula»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000116"
+          },
+          {
+            "origen": "alternativas_relleno[3].ingredientes[2].nombre",
+            "nombre": "rúcula",
+            "es_condimento": false,
+            "condicion": "Solo al elegir el relleno «Sardinas, pimientos asados y rúcula»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000126"
+          },
+          {
+            "origen": "alternativas_relleno[3].ingredientes[3].nombre",
+            "nombre": "aceite de la conserva",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "condicion": "Solo al elegir el relleno «Sardinas, pimientos asados y rúcula»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000129",
+            "derivado_del_producto": true
+          }
+        ]
+      },
+      "catalogueMetadata": {
+        "esquema": "recetario-1.1",
+        "ingredientes_basicos": [
+          "cm-ing-000055",
+          "cm-ing-000034",
+          "cm-ing-000130",
+          "cm-ing-000012",
+          {
+            "nombre": "jamón cocido o pavo cocido",
+            "una_de": [
+              "cm-ing-000035",
+              "cm-ing-000053"
+            ]
+          },
+          "cm-ing-000121"
+        ],
+        "ingredientes_basicos_opciones": [
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "cm-ing-000061",
+              "cm-ing-000014",
+              "cm-ing-000126",
+              "cm-ing-000075"
+            ],
+            "sustituye": [
+              "cm-ing-000034",
+              "cm-ing-000130",
+              "cm-ing-000012",
+              {
+                "nombre": "jamón cocido o pavo cocido",
+                "una_de": [
+                  "cm-ing-000035",
+                  "cm-ing-000053"
+                ]
+              },
+              "cm-ing-000121"
+            ],
+            "nota": "Relleno de pollo y calabacín, con rúcula; sustituye todo el relleno principal, conservando la piadina."
+          },
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "cm-ing-000061",
+              "cm-ing-000014",
+              "cm-ing-000017",
+              "cm-ing-000075"
+            ],
+            "sustituye": [
+              "cm-ing-000034",
+              "cm-ing-000130",
+              "cm-ing-000012",
+              {
+                "nombre": "jamón cocido o pavo cocido",
+                "una_de": [
+                  "cm-ing-000035",
+                  "cm-ing-000053"
+                ]
+              },
+              "cm-ing-000121"
+            ],
+            "nota": "Mismo relleno de pollo y calabacín, eligiendo canónigos en lugar de rúcula."
+          },
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "cm-ing-000034",
+              "cm-ing-000083",
+              "cm-ing-000069"
+            ],
+            "sustituye": [
+              "cm-ing-000034",
+              "cm-ing-000130",
+              "cm-ing-000012",
+              {
+                "nombre": "jamón cocido o pavo cocido",
+                "una_de": [
+                  "cm-ing-000035",
+                  "cm-ing-000053"
+                ]
+              },
+              "cm-ing-000121"
+            ],
+            "nota": "Relleno de hummus y berenjena; sustituye todo el relleno principal, conservando la piadina."
+          },
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "cm-ing-000026",
+              "cm-ing-000020",
+              "cm-ing-000065"
+            ],
+            "sustituye": [
+              "cm-ing-000034",
+              "cm-ing-000130",
+              "cm-ing-000012",
+              {
+                "nombre": "jamón cocido o pavo cocido",
+                "una_de": [
+                  "cm-ing-000035",
+                  "cm-ing-000053"
+                ]
+              },
+              "cm-ing-000121"
+            ],
+            "nota": "Relleno de espinacas y champiñones; sustituye todo el relleno principal, conservando la piadina."
+          },
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "cm-ing-000129",
+              "cm-ing-000116",
+              "cm-ing-000126"
+            ],
+            "sustituye": [
+              "cm-ing-000034",
+              "cm-ing-000130",
+              "cm-ing-000012",
+              {
+                "nombre": "jamón cocido o pavo cocido",
+                "una_de": [
+                  "cm-ing-000035",
+                  "cm-ing-000053"
+                ]
+              },
+              "cm-ing-000121"
+            ],
+            "nota": "Relleno de sardinas y pimientos; sustituye todo el relleno principal, conservando la piadina."
+          }
+        ],
+        "condimentos_opciones": [
+          {
+            "origen": "alternativas_relleno[0].ingredientes[0].nombre",
+            "nombre": "pollo",
+            "es_condimento": false,
+            "condicion": "Solo al elegir el relleno «Pollo, calabacín y salsa de yogur»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000061"
+          },
+          {
+            "origen": "alternativas_relleno[0].ingredientes[1].nombre",
+            "nombre": "calabacín",
+            "es_condimento": false,
+            "condicion": "Solo al elegir el relleno «Pollo, calabacín y salsa de yogur»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000014"
+          },
+          {
+            "origen": "alternativas_relleno[0].ingredientes[2].nombre",
+            "nombre": "rúcula",
+            "es_condimento": false,
+            "condicion": "Solo al elegir el relleno «Pollo, calabacín y salsa de yogur»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000126"
+          },
+          {
+            "origen": "alternativas_relleno[0].ingredientes[2].alternativa.nombre",
+            "nombre": "canónigos",
+            "es_condimento": false,
+            "condicion": "Elegir canónigos en vez de rúcula dentro del relleno de pollo.",
+            "catalogo_ref": "cm-ing-000017"
+          },
+          {
+            "origen": "alternativas_relleno[0].ingredientes[3].nombre",
+            "nombre": "yogur natural",
+            "es_condimento": false,
+            "condicion": "Solo al elegir el relleno «Pollo, calabacín y salsa de yogur»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000075"
+          },
+          {
+            "origen": "alternativas_relleno[0].ingredientes[4].nombre",
+            "nombre": "aceite de oliva",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "condicion": "Solo al elegir el relleno «Pollo, calabacín y salsa de yogur»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000001"
+          },
+          {
+            "origen": "alternativas_relleno[1].ingredientes[0].nombre",
+            "nombre": "hummus",
+            "es_condimento": false,
+            "condicion": "Solo al elegir el relleno «Hummus, berenjena asada y tomate»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000034"
+          },
+          {
+            "origen": "alternativas_relleno[1].ingredientes[1].nombre",
+            "nombre": "berenjena asada",
+            "es_condimento": false,
+            "condicion": "Solo al elegir el relleno «Hummus, berenjena asada y tomate»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000083"
+          },
+          {
+            "origen": "alternativas_relleno[1].ingredientes[2].nombre",
+            "nombre": "tomate",
+            "es_condimento": false,
+            "condicion": "Solo al elegir el relleno «Hummus, berenjena asada y tomate»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000069"
+          },
+          {
+            "origen": "alternativas_relleno[1].ingredientes[3].nombre",
+            "nombre": "comino",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "condicion": "Solo al elegir el relleno «Hummus, berenjena asada y tomate»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000021"
+          },
+          {
+            "origen": "alternativas_relleno[1].ingredientes[4].nombre",
+            "nombre": "aceite de oliva",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "condicion": "Solo al elegir el relleno «Hummus, berenjena asada y tomate»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000001"
+          },
+          {
+            "origen": "alternativas_relleno[2].ingredientes[0].nombre",
+            "nombre": "espinacas",
+            "es_condimento": false,
+            "condicion": "Solo al elegir el relleno «Espinacas, champiñones y requesón»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000026"
+          },
+          {
+            "origen": "alternativas_relleno[2].ingredientes[1].nombre",
+            "nombre": "champiñones",
+            "es_condimento": false,
+            "condicion": "Solo al elegir el relleno «Espinacas, champiñones y requesón»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000020"
+          },
+          {
+            "origen": "alternativas_relleno[2].ingredientes[2].nombre",
+            "nombre": "requesón",
+            "es_condimento": false,
+            "condicion": "Solo al elegir el relleno «Espinacas, champiñones y requesón»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000065"
+          },
+          {
+            "origen": "alternativas_relleno[2].ingredientes[3].nombre",
+            "nombre": "aceite de oliva",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "condicion": "Solo al elegir el relleno «Espinacas, champiñones y requesón»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000001"
+          },
+          {
+            "origen": "alternativas_relleno[2].ingredientes[4].nombre",
+            "nombre": "pimienta",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "condicion": "Solo al elegir el relleno «Espinacas, champiñones y requesón»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000059"
+          },
+          {
+            "origen": "alternativas_relleno[3].ingredientes[0].nombre",
+            "nombre": "sardinas en conserva",
+            "es_condimento": false,
+            "condicion": "Solo al elegir el relleno «Sardinas, pimientos asados y rúcula»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000129"
+          },
+          {
+            "origen": "alternativas_relleno[3].ingredientes[1].nombre",
+            "nombre": "pimientos asados",
+            "es_condimento": false,
+            "condicion": "Solo al elegir el relleno «Sardinas, pimientos asados y rúcula»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000116"
+          },
+          {
+            "origen": "alternativas_relleno[3].ingredientes[2].nombre",
+            "nombre": "rúcula",
+            "es_condimento": false,
+            "condicion": "Solo al elegir el relleno «Sardinas, pimientos asados y rúcula»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000126"
+          },
+          {
+            "origen": "alternativas_relleno[3].ingredientes[3].nombre",
+            "nombre": "aceite de la conserva",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "condicion": "Solo al elegir el relleno «Sardinas, pimientos asados y rúcula»; cantidades por piadina.",
+            "catalogo_ref": "cm-ing-000129",
+            "derivado_del_producto": true
+          }
+        ]
+      }
+    },
+    {
+      "firstPublishedAt": 1791974084,
       "id": "lentejas-calabaza-espinacas-400g",
       "title": "Lentejas cremosas con calabaza y espinacas",
       "category": "Legumbres",
@@ -1900,7 +3731,9 @@
             "nombre": "lentejas cocidas en conserva",
             "cantidad": 400,
             "unidad": "g",
-            "nota": "peso escurrido"
+            "nota": "peso escurrido",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000040"
           }
         },
         {
@@ -1915,7 +3748,9 @@
           "source": {
             "nombre": "calabaza pelada",
             "cantidad": 350,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000015"
           }
         },
         {
@@ -1931,7 +3766,9 @@
             "nombre": "espinacas frescas",
             "unidad": "g",
             "cantidad_min": 100,
-            "cantidad_max": 125
+            "cantidad_max": 125,
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000026"
           }
         },
         {
@@ -1947,7 +3784,10 @@
             "nombre": "cebolla",
             "cantidad": 1,
             "unidad": "unidad",
-            "nota": "mediana"
+            "nota": "mediana",
+            "es_condimento": true,
+            "tipo_condimento": "aromaticos_frescos",
+            "catalogo_ref": "cm-ing-000018"
           }
         },
         {
@@ -1962,7 +3802,10 @@
           "source": {
             "nombre": "ajo",
             "cantidad": 2,
-            "unidad": "dientes"
+            "unidad": "dientes",
+            "es_condimento": true,
+            "tipo_condimento": "aromaticos_frescos",
+            "catalogo_ref": "cm-ing-000005"
           }
         },
         {
@@ -1977,7 +3820,10 @@
           "source": {
             "nombre": "jengibre fresco",
             "cantidad": 10,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": true,
+            "tipo_condimento": "aromaticos_frescos",
+            "catalogo_ref": "cm-ing-000099"
           }
         },
         {
@@ -1992,7 +3838,9 @@
           "source": {
             "nombre": "leche de coco",
             "cantidad": 150,
-            "unidad": "ml"
+            "unidad": "ml",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000101"
           }
         },
         {
@@ -2008,7 +3856,10 @@
             "nombre": "caldo de verduras",
             "cantidad": 200,
             "unidad": "ml",
-            "nota": "más un poco extra si hace falta"
+            "nota": "más un poco extra si hace falta",
+            "es_condimento": true,
+            "tipo_condimento": "fondos_para_cocinar",
+            "catalogo_ref": "cm-ing-000086"
           }
         },
         {
@@ -2023,7 +3874,10 @@
           "source": {
             "nombre": "curry en polvo",
             "cantidad": 1,
-            "unidad": "cucharadita"
+            "unidad": "cucharadita",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000023"
           }
         },
         {
@@ -2038,7 +3892,10 @@
           "source": {
             "nombre": "comino molido",
             "cantidad": 0.5,
-            "unidad": "cucharadita"
+            "unidad": "cucharadita",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000021"
           }
         },
         {
@@ -2053,12 +3910,15 @@
           "source": {
             "nombre": "aceite de oliva virgen extra",
             "cantidad": 2,
-            "unidad": "cucharadas"
+            "unidad": "cucharadas",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000001"
           }
         },
         {
           "index": 11,
-          "name": "sal y pimienta negra",
+          "name": "sal",
           "quantity": "",
           "note": "al gusto",
           "alternative": "",
@@ -2066,12 +3926,32 @@
           "optional": false,
           "group": "",
           "source": {
-            "nombre": "sal y pimienta negra",
-            "nota": "al gusto"
+            "nombre": "sal",
+            "nota": "al gusto",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000066"
           }
         },
         {
           "index": 12,
+          "name": "pimienta negra",
+          "quantity": "",
+          "note": "al gusto",
+          "alternative": "",
+          "pantry": true,
+          "optional": false,
+          "group": "",
+          "source": {
+            "nombre": "pimienta negra",
+            "nota": "al gusto",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000059"
+          }
+        },
+        {
+          "index": 13,
           "name": "zumo de limón",
           "quantity": "",
           "note": "unas gotas al final",
@@ -2081,12 +3961,34 @@
           "group": "",
           "source": {
             "nombre": "zumo de limón",
-            "nota": "unas gotas al final"
+            "nota": "unas gotas al final",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000042"
           }
         }
-      ]
+      ],
+      "shortTitle": "Lentejas con verduras",
+      "shoppingMetadata": {
+        "ingredientes_basicos": [
+          "lentejas cocidas en conserva",
+          "calabaza pelada",
+          "espinacas frescas",
+          "leche de coco"
+        ]
+      },
+      "catalogueMetadata": {
+        "esquema": "recetario-1.1",
+        "ingredientes_basicos": [
+          "cm-ing-000040",
+          "cm-ing-000015",
+          "cm-ing-000026",
+          "cm-ing-000101"
+        ]
+      }
     },
     {
+      "firstPublishedAt": 1792337775,
       "id": "mejillones-marinera",
       "title": "Mejillones a la marinera",
       "category": "Mariscos",
@@ -2113,7 +4015,10 @@
             "cantidad": 500,
             "unidad": "g",
             "nota": "con concha",
-            "alternativa": "mejillones frescos con concha"
+            "alternativa": "mejillones frescos con concha",
+            "es_condimento": false,
+            "alternativa_ref": "cm-ing-000103",
+            "catalogo_ref": "cm-ing-000103"
           }
         },
         {
@@ -2129,7 +4034,9 @@
             "nombre": "tomate triturado",
             "cantidad": 100,
             "unidad": "g",
-            "nota": "sin sal añadida"
+            "nota": "sin sal añadida",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000068"
           }
         },
         {
@@ -2144,7 +4051,10 @@
           "source": {
             "nombre": "cebolla",
             "cantidad": 100,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": true,
+            "tipo_condimento": "aromaticos_frescos",
+            "catalogo_ref": "cm-ing-000018"
           }
         },
         {
@@ -2159,7 +4069,9 @@
           "source": {
             "nombre": "pimiento rojo",
             "cantidad": 100,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000114"
           }
         },
         {
@@ -2174,7 +4086,10 @@
           "source": {
             "nombre": "vino blanco",
             "cantidad": 30,
-            "unidad": "ml"
+            "unidad": "ml",
+            "es_condimento": true,
+            "tipo_condimento": "fondos_para_cocinar",
+            "catalogo_ref": "cm-ing-000074"
           }
         },
         {
@@ -2190,7 +4105,10 @@
             "nombre": "aceite de oliva",
             "cantidad": 1,
             "unidad": "cucharada",
-            "equivalencia_ml": 15
+            "equivalencia_ml": 15,
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000001"
           }
         },
         {
@@ -2204,7 +4122,10 @@
           "group": "",
           "source": {
             "nombre": "pimienta",
-            "nota": "una pizca"
+            "nota": "una pizca",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000059"
           }
         },
         {
@@ -2218,10 +4139,28 @@
           "group": "",
           "source": {
             "nombre": "sal",
-            "nota": "solo si hace falta al final"
+            "nota": "solo si hace falta al final",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000066"
           }
         }
-      ]
+      ],
+      "shoppingMetadata": {
+        "ingredientes_basicos": [
+          "mejillones crudos limpios al vacío",
+          "tomate triturado",
+          "pimiento rojo"
+        ]
+      },
+      "catalogueMetadata": {
+        "esquema": "recetario-1.1",
+        "ingredientes_basicos": [
+          "cm-ing-000103",
+          "cm-ing-000068",
+          "cm-ing-000114"
+        ]
+      }
     },
     {
       "id": "melon-jamon",
@@ -2235,6 +4174,7 @@
       "ingredients": []
     },
     {
+      "firstPublishedAt": 1792325920,
       "id": "menestra-guisada",
       "title": "Menestra guisada",
       "category": "Vegetales",
@@ -2259,7 +4199,9 @@
           "source": {
             "nombre": "menestra congelada",
             "cantidad": 500,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000044"
           }
         },
         {
@@ -2274,7 +4216,10 @@
           "source": {
             "nombre": "cebolla",
             "cantidad": 0.5,
-            "unidad": "unidad"
+            "unidad": "unidad",
+            "es_condimento": true,
+            "tipo_condimento": "aromaticos_frescos",
+            "catalogo_ref": "cm-ing-000018"
           }
         },
         {
@@ -2289,7 +4234,10 @@
           "source": {
             "nombre": "ajo",
             "cantidad": 1,
-            "unidad": "diente"
+            "unidad": "diente",
+            "es_condimento": true,
+            "tipo_condimento": "aromaticos_frescos",
+            "catalogo_ref": "cm-ing-000005"
           }
         },
         {
@@ -2304,7 +4252,10 @@
           "source": {
             "nombre": "aceite de oliva",
             "cantidad": 1,
-            "unidad": "cucharada"
+            "unidad": "cucharada",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000001"
           }
         },
         {
@@ -2320,7 +4271,9 @@
             "nombre": "agua",
             "cantidad": 50,
             "unidad": "ml",
-            "nota": "aproximadamente; ajustar si hace falta"
+            "nota": "aproximadamente; ajustar si hace falta",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000002"
           }
         },
         {
@@ -2334,7 +4287,10 @@
           "group": "",
           "source": {
             "nombre": "sal",
-            "nota": "al gusto"
+            "nota": "al gusto",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000066"
           }
         },
         {
@@ -2348,12 +4304,101 @@
           "group": "",
           "source": {
             "nombre": "pimienta",
-            "nota": "al gusto"
+            "nota": "al gusto",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000059"
           }
         }
-      ]
+      ],
+      "shoppingMetadata": {
+        "ingredientes_basicos": [
+          "menestra congelada"
+        ],
+        "ingredientes_basicos_opciones": [
+          {
+            "tipo": "opcional",
+            "ingredientes": [
+              "Jamón curado"
+            ],
+            "nota": "En tacos, en lugar de carne; opción del sofrito."
+          },
+          {
+            "tipo": "opcional",
+            "ingredientes": [
+              "Jamón cocido"
+            ],
+            "nota": "En tacos, en lugar de carne; opción del sofrito."
+          },
+          {
+            "tipo": "opcional",
+            "ingredientes": [
+              "Carne"
+            ],
+            "nota": "En trocitos, en lugar de jamón; opción del sofrito."
+          },
+          {
+            "tipo": "opcional",
+            "ingredientes": [
+              "Huevos"
+            ],
+            "nota": "Cocidos, para servir como plato principal."
+          },
+          {
+            "tipo": "opcional",
+            "ingredientes": [
+              "Bonito en conserva"
+            ],
+            "nota": "Para servir como plato principal, solo si no lleva carne ni jamón."
+          }
+        ]
+      },
+      "catalogueMetadata": {
+        "esquema": "recetario-1.1",
+        "ingredientes_basicos": [
+          "cm-ing-000044"
+        ],
+        "ingredientes_basicos_opciones": [
+          {
+            "tipo": "opcional",
+            "ingredientes": [
+              "cm-ing-000098"
+            ],
+            "nota": "En tacos, en lugar de carne; opción del sofrito."
+          },
+          {
+            "tipo": "opcional",
+            "ingredientes": [
+              "cm-ing-000035"
+            ],
+            "nota": "En tacos, en lugar de carne; opción del sofrito."
+          },
+          {
+            "tipo": "opcional",
+            "ingredientes": [
+              "cm-ing-000132"
+            ],
+            "nota": "En trocitos, en lugar de jamón; opción del sofrito."
+          },
+          {
+            "tipo": "opcional",
+            "ingredientes": [
+              "cm-ing-000033"
+            ],
+            "nota": "Cocidos, para servir como plato principal."
+          },
+          {
+            "tipo": "opcional",
+            "ingredientes": [
+              "cm-ing-000084"
+            ],
+            "nota": "Para servir como plato principal, solo si no lleva carne ni jamón."
+          }
+        ]
+      }
     },
     {
+      "firstPublishedAt": 1792194742,
       "id": "pan-plano-jamon-queso",
       "title": "Pan plano de jamón y queso",
       "category": "Envueltos y bocados",
@@ -2379,7 +4424,9 @@
             "nombre": "harina de fuerza blanca",
             "cantidad": 4,
             "unidad": "cucharadas",
-            "grupo": "Masa"
+            "grupo": "Masa",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000096"
           }
         },
         {
@@ -2396,7 +4443,9 @@
             "cantidad": 1,
             "unidad": "cucharadita",
             "nota": "rasa",
-            "grupo": "Masa"
+            "grupo": "Masa",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000102"
           }
         },
         {
@@ -2411,7 +4460,10 @@
           "source": {
             "nombre": "sal",
             "nota": "una pizca",
-            "grupo": "Masa"
+            "grupo": "Masa",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000066"
           }
         },
         {
@@ -2427,7 +4479,9 @@
             "nombre": "yogur natural",
             "cantidad": 1,
             "unidad": "cucharada",
-            "grupo": "Masa"
+            "grupo": "Masa",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000075"
           }
         },
         {
@@ -2443,7 +4497,9 @@
             "nombre": "agua",
             "cantidad": 4,
             "unidad": "cucharadas",
-            "grupo": "Masa"
+            "grupo": "Masa",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000002"
           }
         },
         {
@@ -2458,7 +4514,10 @@
           "source": {
             "nombre": "aceite de oliva",
             "nota": "un chorrito",
-            "grupo": "Cocción"
+            "grupo": "Cocción",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000001"
           }
         },
         {
@@ -2466,7 +4525,7 @@
           "name": "queso gouda o cheddar",
           "quantity": "20 g",
           "note": "",
-          "alternative": "",
+          "alternative": "queso gouda; queso cheddar",
           "pantry": false,
           "optional": false,
           "group": "Relleno",
@@ -2474,7 +4533,21 @@
             "nombre": "queso gouda o cheddar",
             "cantidad": 20,
             "unidad": "g",
-            "grupo": "Relleno"
+            "grupo": "Relleno",
+            "es_condimento": false,
+            "seleccion": "una",
+            "alternativas": [
+              {
+                "nombre": "queso gouda",
+                "catalogo_ref": "cm-ing-000124",
+                "es_condimento": false
+              },
+              {
+                "nombre": "queso cheddar",
+                "catalogo_ref": "cm-ing-000118",
+                "es_condimento": false
+              }
+            ]
           }
         },
         {
@@ -2490,7 +4563,9 @@
             "nombre": "jamón cocido ahumado",
             "cantidad": 1,
             "unidad": "loncha",
-            "grupo": "Relleno"
+            "grupo": "Relleno",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000035"
           }
         },
         {
@@ -2506,7 +4581,10 @@
             "nombre": "cebollino fresco",
             "cantidad": 4,
             "unidad": "tallos",
-            "grupo": "Relleno"
+            "grupo": "Relleno",
+            "es_condimento": true,
+            "tipo_condimento": "hierbas_aromaticas",
+            "catalogo_ref": "cm-ing-000019"
           }
         },
         {
@@ -2522,7 +4600,9 @@
             "nombre": "tomates cherry maduros",
             "cantidad": 50,
             "unidad": "g",
-            "grupo": "Relleno"
+            "grupo": "Relleno",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000130"
           }
         },
         {
@@ -2537,7 +4617,10 @@
           "source": {
             "nombre": "mostaza inglesa",
             "nota": "al gusto",
-            "grupo": "Relleno"
+            "grupo": "Relleno",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000105"
           }
         },
         {
@@ -2552,10 +4635,57 @@
           "source": {
             "nombre": "pimienta negra",
             "nota": "una pizca",
-            "grupo": "Relleno"
+            "grupo": "Relleno",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000059"
           }
         }
-      ]
+      ],
+      "shortTitle": "Pan de jamón y queso",
+      "shoppingMetadata": {
+        "ingredientes_basicos": [
+          "harina de fuerza blanca",
+          "yogur natural",
+          "queso gouda",
+          "jamón cocido ahumado",
+          "tomates cherry maduros"
+        ],
+        "ingredientes_basicos_opciones": [
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "queso cheddar"
+            ],
+            "sustituye": [
+              "queso gouda"
+            ],
+            "nota": "Elegir uno de los dos quesos."
+          }
+        ]
+      },
+      "catalogueMetadata": {
+        "esquema": "recetario-1.1",
+        "ingredientes_basicos": [
+          "cm-ing-000096",
+          "cm-ing-000075",
+          "cm-ing-000124",
+          "cm-ing-000035",
+          "cm-ing-000130"
+        ],
+        "ingredientes_basicos_opciones": [
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "cm-ing-000118"
+            ],
+            "sustituye": [
+              "cm-ing-000124"
+            ],
+            "nota": "Elegir uno de los dos quesos."
+          }
+        ]
+      }
     },
     {
       "id": "pasta-feta-pepino-manzana",
@@ -2580,6 +4710,7 @@
       "ingredients": []
     },
     {
+      "firstPublishedAt": 1792189389,
       "id": "pasta-fresca-salmon",
       "title": "Pasta fresca con salmón",
       "category": "Arroces y pastas",
@@ -2604,7 +4735,9 @@
           "source": {
             "nombre": "láminas frescas de lasaña",
             "cantidad": 250,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000107"
           }
         },
         {
@@ -2619,7 +4752,10 @@
           "source": {
             "nombre": "cebolletas",
             "cantidad": 4,
-            "unidad": "unidades"
+            "unidad": "unidades",
+            "es_condimento": true,
+            "tipo_condimento": "aromaticos_frescos",
+            "catalogo_ref": "cm-ing-000087"
           }
         },
         {
@@ -2634,7 +4770,9 @@
           "source": {
             "nombre": "espinacas",
             "cantidad": 160,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000026"
           }
         },
         {
@@ -2649,7 +4787,9 @@
           "source": {
             "nombre": "salmón ahumado",
             "cantidad": 120,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000067"
           }
         },
         {
@@ -2664,7 +4804,10 @@
           "source": {
             "nombre": "limón",
             "cantidad": 1,
-            "unidad": "unidad"
+            "unidad": "unidad",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000042"
           }
         },
         {
@@ -2679,7 +4822,9 @@
           "source": {
             "nombre": "queso parmesano",
             "cantidad": 10,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000050"
           }
         },
         {
@@ -2694,7 +4839,9 @@
           "source": {
             "nombre": "queso cottage",
             "cantidad": 2,
-            "unidad": "cucharadas"
+            "unidad": "cucharadas",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000119"
           }
         },
         {
@@ -2708,7 +4855,10 @@
           "group": "",
           "source": {
             "nombre": "aceite de oliva",
-            "nota": "un chorrito"
+            "nota": "un chorrito",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000001"
           }
         },
         {
@@ -2724,12 +4874,34 @@
             "nombre": "agua hirviendo",
             "cantidad": 500,
             "unidad": "ml",
-            "nota": "aproximadamente; más si hace falta"
+            "nota": "aproximadamente; más si hace falta",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000002"
           }
         }
-      ]
+      ],
+      "shoppingMetadata": {
+        "ingredientes_basicos": [
+          "láminas frescas de lasaña",
+          "espinacas",
+          "salmón ahumado",
+          "queso parmesano",
+          "queso cottage"
+        ]
+      },
+      "catalogueMetadata": {
+        "esquema": "recetario-1.1",
+        "ingredientes_basicos": [
+          "cm-ing-000107",
+          "cm-ing-000026",
+          "cm-ing-000067",
+          "cm-ing-000050",
+          "cm-ing-000119"
+        ]
+      }
     },
     {
+      "firstPublishedAt": 1792335510,
       "id": "patatas-vapor-sabrosas",
       "title": "Patatas al vapor sabrosas",
       "category": "Picoteo y guarniciones",
@@ -2755,7 +4927,10 @@
             "nombre": "patatas lavadas",
             "cantidad": 400,
             "unidad": "g",
-            "alternativa": "patacas novas de temporada"
+            "alternativa": "patacas novas de temporada",
+            "es_condimento": false,
+            "alternativa_ref": "cm-ing-000109",
+            "catalogo_ref": "cm-ing-000109"
           }
         },
         {
@@ -2770,7 +4945,10 @@
           "source": {
             "nombre": "ajo",
             "cantidad": 1,
-            "unidad": "diente"
+            "unidad": "diente",
+            "es_condimento": true,
+            "tipo_condimento": "aromaticos_frescos",
+            "catalogo_ref": "cm-ing-000005"
           }
         },
         {
@@ -2785,7 +4963,10 @@
           "source": {
             "nombre": "lima",
             "cantidad": 1,
-            "unidad": "unidad"
+            "unidad": "unidad",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000041"
           }
         },
         {
@@ -2803,7 +4984,30 @@
             "unidad": "cucharadita",
             "equivalencia_ml": 5,
             "uso": "aliño final",
-            "alternativa": "aceite de las sardinillas"
+            "alternativa": "aceite de las sardinillas",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "alternativa_ref": "cm-ing-000129",
+            "catalogo_ref": "cm-ing-000001",
+            "seleccion": "una",
+            "alternativas": [
+              {
+                "nombre": "aceite de oliva",
+                "cantidad": 1,
+                "unidad": "cucharadita",
+                "equivalencia_ml": 5,
+                "uso": "aliño final",
+                "es_condimento": true,
+                "tipo_condimento": "aceites_acidos_y_salsas",
+                "alternativa_ref": "cm-ing-000129",
+                "catalogo_ref": "cm-ing-000001"
+              },
+              {
+                "nombre": "aceite de las sardinillas",
+                "catalogo_ref": "cm-ing-000129",
+                "derivado_del_producto": true
+              }
+            ]
           }
         },
         {
@@ -2819,7 +5023,9 @@
             "nombre": "agua",
             "cantidad": 1,
             "unidad": "cucharada",
-            "equivalencia_ml": 15
+            "equivalencia_ml": 15,
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000002"
           }
         },
         {
@@ -2834,7 +5040,9 @@
           "source": {
             "nombre": "queso feta",
             "cantidad": 50,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000122"
           }
         },
         {
@@ -2849,7 +5057,10 @@
           "source": {
             "nombre": "laurel",
             "cantidad": 1,
-            "unidad": "hoja pequeña"
+            "unidad": "hoja pequeña",
+            "es_condimento": true,
+            "tipo_condimento": "hierbas_aromaticas",
+            "catalogo_ref": "cm-ing-000037"
           }
         },
         {
@@ -2864,7 +5075,10 @@
           "source": {
             "nombre": "cebollino",
             "cantidad": 1,
-            "unidad": "cucharada"
+            "unidad": "cucharada",
+            "es_condimento": true,
+            "tipo_condimento": "hierbas_aromaticas",
+            "catalogo_ref": "cm-ing-000019"
           }
         },
         {
@@ -2878,7 +5092,10 @@
           "group": "",
           "source": {
             "nombre": "sal",
-            "nota": "una pizca, ajustable al gusto"
+            "nota": "una pizca, ajustable al gusto",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000066"
           }
         },
         {
@@ -2892,12 +5109,48 @@
           "group": "",
           "source": {
             "nombre": "pimienta",
-            "nota": "una pizca, ajustable al gusto"
+            "nota": "una pizca, ajustable al gusto",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000059"
           }
         }
-      ]
+      ],
+      "shortTitle": "Patatas al vapor",
+      "shoppingMetadata": {
+        "ingredientes_basicos": [
+          "patatas lavadas",
+          "queso feta"
+        ],
+        "ingredientes_basicos_opciones": [
+          {
+            "tipo": "opcional",
+            "ingredientes": [
+              "aceite de las sardinillas"
+            ],
+            "nota": "Acompañamiento propuesto para cenar; no forma parte de la versión base."
+          }
+        ]
+      },
+      "catalogueMetadata": {
+        "esquema": "recetario-1.1",
+        "ingredientes_basicos": [
+          "cm-ing-000109",
+          "cm-ing-000122"
+        ],
+        "ingredientes_basicos_opciones": [
+          {
+            "tipo": "opcional",
+            "ingredientes": [
+              "cm-ing-000129"
+            ],
+            "nota": "Acompañamiento propuesto para cenar; no forma parte de la versión base."
+          }
+        ]
+      }
     },
     {
+      "firstPublishedAt": 1791990245,
       "id": "pechuga-pavo-plancha",
       "title": "Pechuga de pavo a la plancha",
       "category": "Carnes exprés",
@@ -2922,7 +5175,9 @@
           "source": {
             "nombre": "filetes de pechuga de pavo",
             "cantidad": 300,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000054"
           }
         },
         {
@@ -2938,12 +5193,15 @@
             "nombre": "aceite de oliva virgen extra",
             "cantidad": 1,
             "unidad": "cucharada",
-            "nota": "15 ml"
+            "nota": "15 ml",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000001"
           }
         },
         {
           "index": 2,
-          "name": "sal y pimienta negra",
+          "name": "sal",
           "quantity": "",
           "note": "al gusto",
           "alternative": "",
@@ -2951,12 +5209,32 @@
           "optional": false,
           "group": "",
           "source": {
-            "nombre": "sal y pimienta negra",
-            "nota": "al gusto"
+            "nombre": "sal",
+            "nota": "al gusto",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000066"
           }
         },
         {
           "index": 3,
+          "name": "pimienta negra",
+          "quantity": "",
+          "note": "al gusto",
+          "alternative": "",
+          "pantry": true,
+          "optional": false,
+          "group": "",
+          "source": {
+            "nombre": "pimienta negra",
+            "nota": "al gusto",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000059"
+          }
+        },
+        {
+          "index": 4,
           "name": "limón",
           "quantity": "",
           "note": "opcional, para servir",
@@ -2966,10 +5244,25 @@
           "group": "",
           "source": {
             "nombre": "limón",
-            "nota": "opcional, para servir"
+            "nota": "opcional, para servir",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000042"
           }
         }
-      ]
+      ],
+      "shortTitle": "Pavo a la plancha",
+      "shoppingMetadata": {
+        "ingredientes_basicos": [
+          "filetes de pechuga de pavo"
+        ]
+      },
+      "catalogueMetadata": {
+        "esquema": "recetario-1.1",
+        "ingredientes_basicos": [
+          "cm-ing-000054"
+        ]
+      }
     },
     {
       "id": "piadina-carne-mechada",
@@ -2983,6 +5276,7 @@
       "ingredients": []
     },
     {
+      "firstPublishedAt": 1792055325,
       "id": "pimientos-asados-cebolla-cosori",
       "title": "Pimientos asados con cebolla",
       "category": "Picoteo y guarniciones",
@@ -3008,7 +5302,9 @@
             "nombre": "pimientos morrones",
             "cantidad": 2,
             "unidad": "unidades",
-            "nota": "grandes, enteros y con pedúnculo"
+            "nota": "grandes, enteros y con pedúnculo",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000114"
           }
         },
         {
@@ -3024,7 +5320,9 @@
             "nombre": "cebolla",
             "cantidad": 1,
             "unidad": "unidad",
-            "nota": "en mitades si es pequeña o cuartos si es grande"
+            "nota": "en mitades si es pequeña o cuartos si es grande",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000018"
           }
         },
         {
@@ -3038,7 +5336,10 @@
           "group": "",
           "source": {
             "nombre": "aceite de oliva virgen extra",
-            "nota": "película fina en spray para asar y un poco para aliñar"
+            "nota": "película fina en spray para asar y un poco para aliñar",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000001"
           }
         },
         {
@@ -3052,7 +5353,10 @@
           "group": "",
           "source": {
             "nombre": "sal",
-            "nota": "al gusto"
+            "nota": "al gusto",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000066"
           }
         },
         {
@@ -3067,7 +5371,10 @@
           "source": {
             "nombre": "ajo crudo",
             "nota": "en láminas finas, al gusto",
-            "opcional": true
+            "opcional": true,
+            "es_condimento": true,
+            "tipo_condimento": "aromaticos_frescos",
+            "catalogo_ref": "cm-ing-000005"
           }
         },
         {
@@ -3084,7 +5391,10 @@
             "cantidad": 0.5,
             "unidad": "cucharadita",
             "nota": "para toda la preparación; alternativa al comino",
-            "opcional": true
+            "opcional": true,
+            "es_condimento": true,
+            "tipo_condimento": "hierbas_aromaticas",
+            "catalogo_ref": "cm-ing-000048"
           }
         },
         {
@@ -3101,10 +5411,27 @@
             "cantidad": 0.25,
             "unidad": "cucharadita",
             "nota": "para toda la preparación; alternativa al orégano",
-            "opcional": true
+            "opcional": true,
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000021"
           }
         }
-      ]
+      ],
+      "shortTitle": "Pimientos asados",
+      "shoppingMetadata": {
+        "ingredientes_basicos": [
+          "pimientos morrones",
+          "cebolla"
+        ]
+      },
+      "catalogueMetadata": {
+        "esquema": "recetario-1.1",
+        "ingredientes_basicos": [
+          "cm-ing-000114",
+          "cm-ing-000018"
+        ]
+      }
     },
     {
       "id": "pollo-a-la-olla",
@@ -3118,6 +5445,7 @@
       "ingredients": []
     },
     {
+      "firstPublishedAt": 1791974084,
       "id": "pollo-guisado-calabacin",
       "title": "Pollo guisado con calabacín",
       "category": "Guisos y asados",
@@ -3144,7 +5472,9 @@
             "unidad": "g",
             "nota": "preferiblemente contramuslos deshuesados",
             "cantidad_min": 500,
-            "cantidad_max": 600
+            "cantidad_max": 600,
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000061"
           }
         },
         {
@@ -3160,7 +5490,10 @@
             "nombre": "cebolla",
             "cantidad": 1,
             "unidad": "unidad",
-            "nota": "mediana, unos 150 g"
+            "nota": "mediana, unos 150 g",
+            "es_condimento": true,
+            "tipo_condimento": "aromaticos_frescos",
+            "catalogo_ref": "cm-ing-000018"
           }
         },
         {
@@ -3176,7 +5509,9 @@
             "nombre": "zanahorias",
             "cantidad": 2,
             "unidad": "unidades",
-            "nota": "unos 150 g"
+            "nota": "unos 150 g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000077"
           }
         },
         {
@@ -3192,7 +5527,9 @@
             "nombre": "calabacín",
             "cantidad": 1,
             "unidad": "unidad",
-            "nota": "unos 250 g"
+            "nota": "unos 250 g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000014"
           }
         },
         {
@@ -3207,7 +5544,9 @@
           "source": {
             "nombre": "tomate triturado",
             "cantidad": 300,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000068"
           }
         },
         {
@@ -3222,7 +5561,10 @@
           "source": {
             "nombre": "ajo",
             "cantidad": 2,
-            "unidad": "dientes"
+            "unidad": "dientes",
+            "es_condimento": true,
+            "tipo_condimento": "aromaticos_frescos",
+            "catalogo_ref": "cm-ing-000005"
           }
         },
         {
@@ -3238,7 +5580,10 @@
             "nombre": "vino blanco seco",
             "unidad": "ml",
             "cantidad_min": 50,
-            "cantidad_max": 75
+            "cantidad_max": 75,
+            "es_condimento": true,
+            "tipo_condimento": "fondos_para_cocinar",
+            "catalogo_ref": "cm-ing-000074"
           }
         },
         {
@@ -3254,7 +5599,10 @@
             "nombre": "aceite de oliva virgen extra",
             "unidad": "cucharadas",
             "cantidad_min": 2,
-            "cantidad_max": 3
+            "cantidad_max": 3,
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000001"
           }
         },
         {
@@ -3269,7 +5617,10 @@
           "source": {
             "nombre": "pimentón dulce",
             "cantidad": 0.5,
-            "unidad": "cucharadita"
+            "unidad": "cucharadita",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000058"
           }
         },
         {
@@ -3284,7 +5635,10 @@
           "source": {
             "nombre": "laurel",
             "cantidad": 1,
-            "unidad": "hoja"
+            "unidad": "hoja",
+            "es_condimento": true,
+            "tipo_condimento": "hierbas_aromaticas",
+            "catalogo_ref": "cm-ing-000037"
           }
         },
         {
@@ -3298,12 +5652,15 @@
           "group": "",
           "source": {
             "nombre": "tomillo",
-            "nota": "opcional"
+            "nota": "opcional",
+            "es_condimento": true,
+            "tipo_condimento": "hierbas_aromaticas",
+            "catalogo_ref": "cm-ing-000070"
           }
         },
         {
           "index": 11,
-          "name": "sal y pimienta negra",
+          "name": "sal",
           "quantity": "",
           "note": "al gusto",
           "alternative": "",
@@ -3311,27 +5668,114 @@
           "optional": false,
           "group": "",
           "source": {
-            "nombre": "sal y pimienta negra",
-            "nota": "al gusto"
+            "nombre": "sal",
+            "nota": "al gusto",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000066"
           }
         },
         {
           "index": 12,
-          "name": "agua o caldo de pollo",
+          "name": "pimienta negra",
           "quantity": "",
-          "note": "solo si hace falta",
+          "note": "al gusto",
           "alternative": "",
           "pantry": true,
           "optional": false,
           "group": "",
           "source": {
+            "nombre": "pimienta negra",
+            "nota": "al gusto",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000059"
+          }
+        },
+        {
+          "index": 13,
+          "name": "agua o caldo de pollo",
+          "quantity": "",
+          "note": "solo si hace falta",
+          "alternative": "agua; caldo de pollo",
+          "pantry": true,
+          "optional": false,
+          "group": "",
+          "source": {
             "nombre": "agua o caldo de pollo",
-            "nota": "solo si hace falta"
+            "nota": "solo si hace falta",
+            "seleccion": "una",
+            "alternativas": [
+              {
+                "nombre": "agua",
+                "catalogo_ref": "cm-ing-000002",
+                "es_condimento": false
+              },
+              {
+                "nombre": "caldo de pollo",
+                "catalogo_ref": "cm-ing-000016",
+                "es_condimento": true,
+                "tipo_condimento": "fondos_para_cocinar"
+              }
+            ]
           }
         }
-      ]
+      ],
+      "shortTitle": "Pollo guisado",
+      "shoppingMetadata": {
+        "ingredientes_basicos": [
+          "pollo troceado",
+          "zanahorias",
+          "calabacín",
+          "tomate triturado"
+        ],
+        "condimentos_opciones": [
+          {
+            "origen": "ingredientes[13].nombre",
+            "nombre": "agua",
+            "es_condimento": false,
+            "condicion": "Si se elige agua, no es condimento.",
+            "catalogo_ref": "cm-ing-000002"
+          },
+          {
+            "origen": "ingredientes[13].nombre",
+            "nombre": "caldo de pollo",
+            "es_condimento": true,
+            "tipo_condimento": "fondos_para_cocinar",
+            "condicion": "Solo si se elige caldo en lugar de agua.",
+            "catalogo_ref": "cm-ing-000016"
+          }
+        ]
+      },
+      "catalogueMetadata": {
+        "esquema": "recetario-1.1",
+        "ingredientes_basicos": [
+          "cm-ing-000061",
+          "cm-ing-000077",
+          "cm-ing-000014",
+          "cm-ing-000068"
+        ],
+        "condimentos_opciones": [
+          {
+            "origen": "ingredientes[13].nombre",
+            "nombre": "agua",
+            "es_condimento": false,
+            "condicion": "Si se elige agua, no es condimento.",
+            "catalogo_ref": "cm-ing-000002"
+          },
+          {
+            "origen": "ingredientes[13].nombre",
+            "nombre": "caldo de pollo",
+            "es_condimento": true,
+            "tipo_condimento": "fondos_para_cocinar",
+            "condicion": "Solo si se elige caldo en lugar de agua.",
+            "catalogo_ref": "cm-ing-000016"
+          }
+        ]
+      }
     },
     {
+      "firstPublishedAt": 1792340074,
       "id": "pollo-guisado-calabacin-cocotte",
       "title": "Pollo guisado con calabacín en cocotte",
       "category": "Guisos y asados",
@@ -3364,8 +5808,33 @@
               "nombre": "cuartos traseros de pollo",
               "cantidad": 2,
               "unidad": "unidades",
-              "nota": "con hueso y sin piel; dos raciones generosas"
-            }
+              "nota": "con hueso y sin piel; dos raciones generosas",
+              "es_condimento": false,
+              "catalogo_ref": "cm-ing-000092"
+            },
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000091",
+            "seleccion": "una",
+            "alternativas": [
+              {
+                "nombre": "contramuslos de pollo",
+                "cantidad": 4,
+                "unidad": "unidades",
+                "peso_min_g": 800,
+                "peso_max_g": 1000,
+                "nota": "enteros, con hueso y sin piel",
+                "es_condimento": false,
+                "catalogo_ref": "cm-ing-000091"
+              },
+              {
+                "nombre": "cuartos traseros de pollo",
+                "cantidad": 2,
+                "unidad": "unidades",
+                "nota": "con hueso y sin piel; dos raciones generosas",
+                "es_condimento": false,
+                "catalogo_ref": "cm-ing-000092"
+              }
+            ]
           }
         },
         {
@@ -3381,7 +5850,10 @@
             "nombre": "cebolla",
             "cantidad": 1,
             "unidad": "unidad",
-            "peso_g": 150
+            "peso_g": 150,
+            "es_condimento": true,
+            "tipo_condimento": "aromaticos_frescos",
+            "catalogo_ref": "cm-ing-000018"
           }
         },
         {
@@ -3397,7 +5869,9 @@
             "nombre": "zanahorias",
             "cantidad": 2,
             "unidad": "unidades",
-            "peso_g": 150
+            "peso_g": 150,
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000077"
           }
         },
         {
@@ -3413,7 +5887,9 @@
             "nombre": "calabacín",
             "cantidad": 1,
             "unidad": "unidad",
-            "peso_g": 250
+            "peso_g": 250,
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000014"
           }
         },
         {
@@ -3428,7 +5904,9 @@
           "source": {
             "nombre": "tomate triturado",
             "cantidad": 300,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000068"
           }
         },
         {
@@ -3443,7 +5921,10 @@
           "source": {
             "nombre": "ajo",
             "cantidad": 2,
-            "unidad": "dientes"
+            "unidad": "dientes",
+            "es_condimento": true,
+            "tipo_condimento": "aromaticos_frescos",
+            "catalogo_ref": "cm-ing-000005"
           }
         },
         {
@@ -3459,7 +5940,10 @@
             "nombre": "vino blanco seco",
             "cantidad_min": 50,
             "cantidad_max": 75,
-            "unidad": "ml"
+            "unidad": "ml",
+            "es_condimento": true,
+            "tipo_condimento": "fondos_para_cocinar",
+            "catalogo_ref": "cm-ing-000074"
           }
         },
         {
@@ -3475,7 +5959,10 @@
             "nombre": "aceite de oliva virgen extra",
             "cantidad": 2,
             "unidad": "cucharadas",
-            "equivalencia_ml": 30
+            "equivalencia_ml": 30,
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000001"
           }
         },
         {
@@ -3483,7 +5970,7 @@
           "name": "agua o caldo de pollo",
           "quantity": "75–150 ml",
           "note": "",
-          "alternative": "",
+          "alternative": "agua; caldo de pollo",
           "pantry": true,
           "optional": false,
           "group": "",
@@ -3491,7 +5978,21 @@
             "nombre": "agua o caldo de pollo",
             "cantidad_min": 75,
             "cantidad_max": 150,
-            "unidad": "ml"
+            "unidad": "ml",
+            "seleccion": "una",
+            "alternativas": [
+              {
+                "nombre": "agua",
+                "catalogo_ref": "cm-ing-000002",
+                "es_condimento": false
+              },
+              {
+                "nombre": "caldo de pollo",
+                "catalogo_ref": "cm-ing-000016",
+                "es_condimento": true,
+                "tipo_condimento": "fondos_para_cocinar"
+              }
+            ]
           }
         },
         {
@@ -3506,7 +6007,10 @@
           "source": {
             "nombre": "pimentón dulce",
             "cantidad": 0.5,
-            "unidad": "cucharadita"
+            "unidad": "cucharadita",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000058"
           }
         },
         {
@@ -3521,7 +6025,10 @@
           "source": {
             "nombre": "laurel",
             "cantidad": 1,
-            "unidad": "hoja"
+            "unidad": "hoja",
+            "es_condimento": true,
+            "tipo_condimento": "hierbas_aromaticas",
+            "catalogo_ref": "cm-ing-000037"
           }
         },
         {
@@ -3537,12 +6044,15 @@
             "nombre": "tomillo",
             "cantidad": 1,
             "unidad": "ramita pequeña",
-            "opcional": true
+            "opcional": true,
+            "es_condimento": true,
+            "tipo_condimento": "hierbas_aromaticas",
+            "catalogo_ref": "cm-ing-000070"
           }
         },
         {
           "index": 12,
-          "name": "sal y pimienta negra",
+          "name": "sal",
           "quantity": "",
           "note": "al gusto",
           "alternative": "",
@@ -3550,13 +6060,86 @@
           "optional": false,
           "group": "",
           "source": {
-            "nombre": "sal y pimienta negra",
-            "nota": "al gusto"
+            "nombre": "sal",
+            "nota": "al gusto",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000066"
+          }
+        },
+        {
+          "index": 13,
+          "name": "pimienta negra",
+          "quantity": "",
+          "note": "al gusto",
+          "alternative": "",
+          "pantry": true,
+          "optional": false,
+          "group": "",
+          "source": {
+            "nombre": "pimienta negra",
+            "nota": "al gusto",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000059"
           }
         }
-      ]
+      ],
+      "shortTitle": "Pollo guisado en cocotte",
+      "shoppingMetadata": {
+        "ingredientes_basicos": [
+          "contramuslos de pollo",
+          "zanahorias",
+          "calabacín",
+          "tomate triturado"
+        ],
+        "condimentos_opciones": [
+          {
+            "origen": "ingredientes[8].nombre",
+            "nombre": "agua",
+            "es_condimento": false,
+            "condicion": "Si se elige agua, no es condimento.",
+            "catalogo_ref": "cm-ing-000002"
+          },
+          {
+            "origen": "ingredientes[8].nombre",
+            "nombre": "caldo de pollo",
+            "es_condimento": true,
+            "tipo_condimento": "fondos_para_cocinar",
+            "condicion": "Solo si se elige caldo en lugar de agua.",
+            "catalogo_ref": "cm-ing-000016"
+          }
+        ]
+      },
+      "catalogueMetadata": {
+        "esquema": "recetario-1.1",
+        "ingredientes_basicos": [
+          "cm-ing-000091",
+          "cm-ing-000077",
+          "cm-ing-000014",
+          "cm-ing-000068"
+        ],
+        "condimentos_opciones": [
+          {
+            "origen": "ingredientes[8].nombre",
+            "nombre": "agua",
+            "es_condimento": false,
+            "condicion": "Si se elige agua, no es condimento.",
+            "catalogo_ref": "cm-ing-000002"
+          },
+          {
+            "origen": "ingredientes[8].nombre",
+            "nombre": "caldo de pollo",
+            "es_condimento": true,
+            "tipo_condimento": "fondos_para_cocinar",
+            "condicion": "Solo si se elige caldo en lugar de agua.",
+            "catalogo_ref": "cm-ing-000016"
+          }
+        ]
+      }
     },
     {
+      "firstPublishedAt": 1792094185,
       "id": "pollo-satisfryer",
       "title": "Pollo Satisfryer",
       "category": "Guisos y asados",
@@ -3582,7 +6165,9 @@
             "nombre": "cuartos traseros de pollo",
             "cantidad": 2,
             "unidad": "unidades",
-            "nota": "con hueso y piel"
+            "nota": "con hueso y piel",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000092"
           }
         },
         {
@@ -3598,7 +6183,9 @@
             "nombre": "calabacín",
             "cantidad": 0.5,
             "unidad": "unidad",
-            "nota": "mediano, unos 150 g"
+            "nota": "mediano, unos 150 g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000014"
           }
         },
         {
@@ -3614,7 +6201,9 @@
             "nombre": "berenjena",
             "cantidad": 0.5,
             "unidad": "unidad",
-            "nota": "pequeña, unos 150 g"
+            "nota": "pequeña, unos 150 g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000083"
           }
         },
         {
@@ -3630,7 +6219,9 @@
             "nombre": "cebolla",
             "cantidad": 1,
             "unidad": "unidad",
-            "nota": "pequeña"
+            "nota": "pequeña",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000018"
           }
         },
         {
@@ -3645,7 +6236,9 @@
           "source": {
             "nombre": "pimiento verde",
             "cantidad": 0.5,
-            "unidad": "unidad"
+            "unidad": "unidad",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000115"
           }
         },
         {
@@ -3661,7 +6254,9 @@
             "nombre": "tomate",
             "cantidad": 1,
             "unidad": "unidad",
-            "nota": "mediano"
+            "nota": "mediano",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000069"
           }
         },
         {
@@ -3677,7 +6272,10 @@
             "nombre": "aceite de oliva virgen extra",
             "cantidad": 10,
             "unidad": "ml",
-            "nota": "2 cucharaditas en total, incluido el papel"
+            "nota": "2 cucharaditas en total, incluido el papel",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000001"
           }
         },
         {
@@ -3693,7 +6291,10 @@
             "nombre": "vino blanco seco",
             "cantidad": 30,
             "unidad": "ml",
-            "nota": "2 cucharadas"
+            "nota": "2 cucharadas",
+            "es_condimento": true,
+            "tipo_condimento": "fondos_para_cocinar",
+            "catalogo_ref": "cm-ing-000074"
           }
         },
         {
@@ -3708,7 +6309,10 @@
           "source": {
             "nombre": "tomillo seco",
             "cantidad": 0.5,
-            "unidad": "cucharadita"
+            "unidad": "cucharadita",
+            "es_condimento": true,
+            "tipo_condimento": "hierbas_aromaticas",
+            "catalogo_ref": "cm-ing-000070"
           }
         },
         {
@@ -3724,12 +6328,15 @@
             "nombre": "romero seco",
             "cantidad": 0.5,
             "unidad": "cucharadita",
-            "nota": "ligeramente desmenuzado"
+            "nota": "ligeramente desmenuzado",
+            "es_condimento": true,
+            "tipo_condimento": "hierbas_aromaticas",
+            "catalogo_ref": "cm-ing-000125"
           }
         },
         {
           "index": 10,
-          "name": "sal y pimienta negra",
+          "name": "sal",
           "quantity": "",
           "note": "sal moderada; pimienta al gusto",
           "alternative": "",
@@ -3737,13 +6344,103 @@
           "optional": false,
           "group": "",
           "source": {
-            "nombre": "sal y pimienta negra",
-            "nota": "sal moderada; pimienta al gusto"
+            "nombre": "sal",
+            "nota": "sal moderada; pimienta al gusto",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000066"
+          }
+        },
+        {
+          "index": 11,
+          "name": "pimienta negra",
+          "quantity": "",
+          "note": "sal moderada; pimienta al gusto",
+          "alternative": "",
+          "pantry": true,
+          "optional": false,
+          "group": "",
+          "source": {
+            "nombre": "pimienta negra",
+            "nota": "sal moderada; pimienta al gusto",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000059"
           }
         }
-      ]
+      ],
+      "shoppingMetadata": {
+        "ingredientes_basicos": [
+          "Pollo troceado",
+          "calabacín",
+          "berenjena",
+          "cebolla",
+          "pimiento verde",
+          "tomate"
+        ],
+        "ingredientes_basicos_opciones": [
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "Patata"
+            ],
+            "sustituye": [
+              "calabacín",
+              "berenjena"
+            ],
+            "nota": "Sustituye ambas verduras y requiere la precocción indicada."
+          },
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "Boniato"
+            ],
+            "sustituye": [
+              "calabacín",
+              "berenjena"
+            ],
+            "nota": "En lugar de patata; sustituye ambas verduras y requiere la precocción indicada."
+          }
+        ]
+      },
+      "catalogueMetadata": {
+        "esquema": "recetario-1.1",
+        "ingredientes_basicos": [
+          "cm-ing-000061",
+          "cm-ing-000014",
+          "cm-ing-000083",
+          "cm-ing-000018",
+          "cm-ing-000115",
+          "cm-ing-000069"
+        ],
+        "ingredientes_basicos_opciones": [
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "cm-ing-000109"
+            ],
+            "sustituye": [
+              "cm-ing-000014",
+              "cm-ing-000083"
+            ],
+            "nota": "Sustituye ambas verduras y requiere la precocción indicada."
+          },
+          {
+            "tipo": "alternativa",
+            "ingredientes": [
+              "cm-ing-000011"
+            ],
+            "sustituye": [
+              "cm-ing-000014",
+              "cm-ing-000083"
+            ],
+            "nota": "En lugar de patata; sustituye ambas verduras y requiere la precocción indicada."
+          }
+        ]
+      }
     },
     {
+      "firstPublishedAt": 1792254663,
       "id": "potaje-bacalao",
       "title": "Potaje de bacalao",
       "category": "Legumbres",
@@ -3769,7 +6466,9 @@
             "nombre": "garbanzos cocidos",
             "cantidad": 400,
             "unidad": "g",
-            "nota": "peso escurrido"
+            "nota": "peso escurrido",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000031"
           }
         },
         {
@@ -3784,7 +6483,9 @@
           "source": {
             "nombre": "bacalao desalado sin espinas",
             "cantidad": 200,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000009"
           }
         },
         {
@@ -3799,7 +6500,9 @@
           "source": {
             "nombre": "espinacas frescas",
             "cantidad": 200,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000026"
           }
         },
         {
@@ -3814,7 +6517,10 @@
           "source": {
             "nombre": "cebolla",
             "cantidad": 150,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": true,
+            "tipo_condimento": "aromaticos_frescos",
+            "catalogo_ref": "cm-ing-000018"
           }
         },
         {
@@ -3829,7 +6535,10 @@
           "source": {
             "nombre": "ajo",
             "cantidad": 2,
-            "unidad": "dientes"
+            "unidad": "dientes",
+            "es_condimento": true,
+            "tipo_condimento": "aromaticos_frescos",
+            "catalogo_ref": "cm-ing-000005"
           }
         },
         {
@@ -3844,7 +6553,10 @@
           "source": {
             "nombre": "aceite de oliva virgen extra",
             "cantidad": 10,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000001"
           }
         },
         {
@@ -3859,7 +6571,10 @@
           "source": {
             "nombre": "pimentón dulce",
             "cantidad": 0.5,
-            "unidad": "cucharadita"
+            "unidad": "cucharadita",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000058"
           }
         },
         {
@@ -3874,7 +6589,10 @@
           "source": {
             "nombre": "laurel",
             "cantidad": 1,
-            "unidad": "hoja"
+            "unidad": "hoja",
+            "es_condimento": true,
+            "tipo_condimento": "hierbas_aromaticas",
+            "catalogo_ref": "cm-ing-000037"
           }
         },
         {
@@ -3890,7 +6608,9 @@
             "nombre": "agua",
             "cantidad": 350,
             "unidad": "ml",
-            "cantidad_max": 450
+            "cantidad_max": 450,
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000002"
           }
         },
         {
@@ -3907,12 +6627,31 @@
             "cantidad": null,
             "unidad": null,
             "opcional": true,
-            "nota": "solo si hace falta"
+            "nota": "solo si hace falta",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000066"
           }
         }
-      ]
+      ],
+      "shoppingMetadata": {
+        "ingredientes_basicos": [
+          "garbanzos cocidos",
+          "bacalao desalado sin espinas",
+          "espinacas frescas"
+        ]
+      },
+      "catalogueMetadata": {
+        "esquema": "recetario-1.1",
+        "ingredientes_basicos": [
+          "cm-ing-000031",
+          "cm-ing-000009",
+          "cm-ing-000026"
+        ]
+      }
     },
     {
+      "firstPublishedAt": 1791994818,
       "id": "revuelto-champinones-trigueros",
       "title": "Revuelto de champiñones y trigueros",
       "category": "Huevos",
@@ -3937,7 +6676,9 @@
           "source": {
             "nombre": "huevos",
             "cantidad": 4,
-            "unidad": "unidades"
+            "unidad": "unidades",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000033"
           }
         },
         {
@@ -3953,7 +6694,9 @@
             "nombre": "champiñones",
             "cantidad": 150,
             "unidad": "g",
-            "nota": "enteros o laminados"
+            "nota": "enteros o laminados",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000020"
           }
         },
         {
@@ -3968,7 +6711,9 @@
           "source": {
             "nombre": "espárragos trigueros",
             "cantidad": 200,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000094"
           }
         },
         {
@@ -3983,7 +6728,10 @@
           "source": {
             "nombre": "ajo",
             "cantidad": 1,
-            "unidad": "diente"
+            "unidad": "diente",
+            "es_condimento": true,
+            "tipo_condimento": "aromaticos_frescos",
+            "catalogo_ref": "cm-ing-000005"
           }
         },
         {
@@ -3998,12 +6746,15 @@
           "source": {
             "nombre": "aceite de oliva virgen extra",
             "cantidad": 1,
-            "unidad": "cucharada"
+            "unidad": "cucharada",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000001"
           }
         },
         {
           "index": 5,
-          "name": "sal y pimienta negra",
+          "name": "sal",
           "quantity": "",
           "note": "al gusto",
           "alternative": "",
@@ -4011,12 +6762,32 @@
           "optional": false,
           "group": "",
           "source": {
-            "nombre": "sal y pimienta negra",
-            "nota": "al gusto"
+            "nombre": "sal",
+            "nota": "al gusto",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000066"
           }
         },
         {
           "index": 6,
+          "name": "pimienta negra",
+          "quantity": "",
+          "note": "al gusto",
+          "alternative": "",
+          "pantry": true,
+          "optional": false,
+          "group": "",
+          "source": {
+            "nombre": "pimienta negra",
+            "nota": "al gusto",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000059"
+          }
+        },
+        {
+          "index": 7,
           "name": "perejil picado",
           "quantity": "",
           "note": "",
@@ -4026,11 +6797,14 @@
           "group": "",
           "source": {
             "nombre": "perejil picado",
-            "opcional": true
+            "opcional": true,
+            "es_condimento": true,
+            "tipo_condimento": "hierbas_aromaticas",
+            "catalogo_ref": "cm-ing-000112"
           }
         },
         {
-          "index": 7,
+          "index": 8,
           "name": "agua",
           "quantity": "",
           "note": "un poco, solo si los tallos son gruesos",
@@ -4041,10 +6815,28 @@
           "source": {
             "nombre": "agua",
             "nota": "un poco, solo si los tallos son gruesos",
-            "opcional": true
+            "opcional": true,
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000002"
           }
         }
-      ]
+      ],
+      "shortTitle": "Revuelto de verduras",
+      "shoppingMetadata": {
+        "ingredientes_basicos": [
+          "huevos",
+          "champiñones",
+          "espárragos trigueros"
+        ]
+      },
+      "catalogueMetadata": {
+        "esquema": "recetario-1.1",
+        "ingredientes_basicos": [
+          "cm-ing-000033",
+          "cm-ing-000020",
+          "cm-ing-000094"
+        ]
+      }
     },
     {
       "id": "salmorejo",
@@ -4080,6 +6872,7 @@
       "ingredients": []
     },
     {
+      "firstPublishedAt": 1792186528,
       "id": "sardinas-marinadas",
       "title": "Sardinas marinadas",
       "category": "Pescado azul",
@@ -4105,7 +6898,9 @@
             "nombre": "sardinas medianas",
             "cantidad": 12,
             "unidad": "unidades",
-            "nota": "limpias, en lomos"
+            "nota": "limpias, en lomos",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000127"
           }
         },
         {
@@ -4120,7 +6915,9 @@
           "source": {
             "nombre": "tomates maduros carnosos",
             "cantidad": 2,
-            "unidad": "unidades"
+            "unidad": "unidades",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000069"
           }
         },
         {
@@ -4135,7 +6932,9 @@
           "source": {
             "nombre": "aceitunas verdes deshuesadas",
             "cantidad": 15,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000079"
           }
         },
         {
@@ -4150,7 +6949,9 @@
           "source": {
             "nombre": "aceitunas negras deshuesadas",
             "cantidad": 15,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000078"
           }
         },
         {
@@ -4166,7 +6967,10 @@
             "nombre": "cebolleta",
             "cantidad": 0.5,
             "unidad": "unidad",
-            "nota": "tallo tierno"
+            "nota": "tallo tierno",
+            "es_condimento": true,
+            "tipo_condimento": "aromaticos_frescos",
+            "catalogo_ref": "cm-ing-000087"
           }
         },
         {
@@ -4182,7 +6986,10 @@
             "nombre": "tomillo fresco",
             "cantidad": 1,
             "unidad": "ramita",
-            "nota": "o una pizca de tomillo seco"
+            "nota": "o una pizca de tomillo seco",
+            "es_condimento": true,
+            "tipo_condimento": "hierbas_aromaticas",
+            "catalogo_ref": "cm-ing-000070"
           }
         },
         {
@@ -4196,7 +7003,10 @@
           "group": "",
           "source": {
             "nombre": "cebollino picado",
-            "nota": "al gusto"
+            "nota": "al gusto",
+            "es_condimento": true,
+            "tipo_condimento": "hierbas_aromaticas",
+            "catalogo_ref": "cm-ing-000019"
           }
         },
         {
@@ -4210,7 +7020,10 @@
           "group": "",
           "source": {
             "nombre": "vinagre de manzana",
-            "nota": "cantidad suficiente"
+            "nota": "cantidad suficiente",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000131"
           }
         },
         {
@@ -4223,7 +7036,10 @@
           "optional": false,
           "group": "",
           "source": {
-            "nombre": "aceite de oliva virgen extra"
+            "nombre": "aceite de oliva virgen extra",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000001"
           }
         },
         {
@@ -4239,7 +7055,10 @@
             "nombre": "sal gorda",
             "cantidad": 100,
             "unidad": "g",
-            "nota": "para la salmuera"
+            "nota": "para la salmuera",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000066"
           }
         },
         {
@@ -4255,7 +7074,9 @@
             "nombre": "agua",
             "cantidad": 1,
             "unidad": "l",
-            "nota": "para la salmuera"
+            "nota": "para la salmuera",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000002"
           }
         },
         {
@@ -4269,7 +7090,10 @@
           "group": "",
           "source": {
             "nombre": "sal fina",
-            "nota": "una pizca"
+            "nota": "una pizca",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000066"
           }
         },
         {
@@ -4284,12 +7108,33 @@
           "source": {
             "nombre": "chile en polvo",
             "opcional": true,
-            "nota": "una pizca"
+            "nota": "una pizca",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000089"
           }
         }
-      ]
+      ],
+      "shoppingMetadata": {
+        "ingredientes_basicos": [
+          "sardinas medianas",
+          "tomates maduros carnosos",
+          "aceitunas verdes deshuesadas",
+          "aceitunas negras deshuesadas"
+        ]
+      },
+      "catalogueMetadata": {
+        "esquema": "recetario-1.1",
+        "ingredientes_basicos": [
+          "cm-ing-000127",
+          "cm-ing-000069",
+          "cm-ing-000079",
+          "cm-ing-000078"
+        ]
+      }
     },
     {
+      "firstPublishedAt": 1792193060,
       "id": "shakshuka-alubias-portobello",
       "title": "Shakshuka de alubias y portobello",
       "category": "Legumbres",
@@ -4314,7 +7159,9 @@
           "source": {
             "nombre": "champiñones portobello",
             "cantidad": 250,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000088"
           }
         },
         {
@@ -4335,8 +7182,33 @@
               "nombre": "pimentón ahumado",
               "cantidad": null,
               "unidad": null,
-              "nota": "una pizca; en lugar del chorizo"
-            }
+              "nota": "una pizca; en lugar del chorizo",
+              "es_condimento": true,
+              "tipo_condimento": "sal_y_especias",
+              "catalogo_ref": "cm-ing-000057"
+            },
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000090",
+            "seleccion": "una",
+            "alternativas": [
+              {
+                "nombre": "chorizo",
+                "cantidad": 10,
+                "unidad": "g",
+                "grupo_alternativa": "sabor_ahumado",
+                "es_condimento": false,
+                "catalogo_ref": "cm-ing-000090"
+              },
+              {
+                "nombre": "pimentón ahumado",
+                "cantidad": null,
+                "unidad": null,
+                "nota": "una pizca; en lugar del chorizo",
+                "es_condimento": true,
+                "tipo_condimento": "sal_y_especias",
+                "catalogo_ref": "cm-ing-000057"
+              }
+            ]
           }
         },
         {
@@ -4351,7 +7223,10 @@
           "source": {
             "nombre": "perejil de hoja plana",
             "cantidad": 15,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": true,
+            "tipo_condimento": "hierbas_aromaticas",
+            "catalogo_ref": "cm-ing-000112"
           }
         },
         {
@@ -4367,7 +7242,9 @@
             "nombre": "alubias blancas cocidas en conserva",
             "cantidad": 400,
             "unidad": "g",
-            "nota": "1 lata; peso neto con líquido, no escurrido"
+            "nota": "1 lata; peso neto con líquido, no escurrido",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000081"
           }
         },
         {
@@ -4382,7 +7259,9 @@
           "source": {
             "nombre": "tomates cherry maduros",
             "cantidad": 100,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000130"
           }
         },
         {
@@ -4397,7 +7276,9 @@
           "source": {
             "nombre": "huevos",
             "cantidad": 4,
-            "unidad": "unidades"
+            "unidad": "unidades",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000033"
           }
         },
         {
@@ -4412,7 +7293,9 @@
           "source": {
             "nombre": "queso feta",
             "cantidad": 20,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000122"
           }
         },
         {
@@ -4426,12 +7309,15 @@
           "group": "",
           "source": {
             "nombre": "aceite de oliva",
-            "nota": "un chorrito"
+            "nota": "un chorrito",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000001"
           }
         },
         {
           "index": 8,
-          "name": "sal y pimienta negra",
+          "name": "sal",
           "quantity": "",
           "note": "al gusto",
           "alternative": "",
@@ -4439,12 +7325,32 @@
           "optional": false,
           "group": "",
           "source": {
-            "nombre": "sal y pimienta negra",
-            "nota": "al gusto"
+            "nombre": "sal",
+            "nota": "al gusto",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000066"
           }
         },
         {
           "index": 9,
+          "name": "pimienta negra",
+          "quantity": "",
+          "note": "al gusto",
+          "alternative": "",
+          "pantry": true,
+          "optional": false,
+          "group": "",
+          "source": {
+            "nombre": "pimienta negra",
+            "nota": "al gusto",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000059"
+          }
+        },
+        {
+          "index": 10,
           "name": "aceite de oliva virgen extra",
           "quantity": "",
           "note": "un hilo, opcional",
@@ -4455,12 +7361,36 @@
           "source": {
             "nombre": "aceite de oliva virgen extra",
             "nota": "un hilo, opcional",
-            "opcional": true
+            "opcional": true,
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000001"
           }
         }
-      ]
+      ],
+      "shortTitle": "Shakshuka de alubias",
+      "shoppingMetadata": {
+        "ingredientes_basicos": [
+          "champiñones portobello",
+          "alubias blancas cocidas en conserva",
+          "tomates cherry maduros",
+          "huevos",
+          "queso feta"
+        ]
+      },
+      "catalogueMetadata": {
+        "esquema": "recetario-1.1",
+        "ingredientes_basicos": [
+          "cm-ing-000088",
+          "cm-ing-000081",
+          "cm-ing-000130",
+          "cm-ing-000033",
+          "cm-ing-000122"
+        ]
+      }
     },
     {
+      "firstPublishedAt": 1791974084,
       "id": "tortilla-boniato-espinacas-parmesano",
       "title": "Tortilla de boniato, espinacas y parmesano",
       "category": "Huevos",
@@ -4485,7 +7415,9 @@
           "source": {
             "nombre": "boniato pelado",
             "cantidad": 300,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000011"
           }
         },
         {
@@ -4500,7 +7432,9 @@
           "source": {
             "nombre": "espinacas frescas",
             "cantidad": 100,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000026"
           }
         },
         {
@@ -4515,7 +7449,9 @@
           "source": {
             "nombre": "huevos grandes",
             "cantidad": 4,
-            "unidad": "unidades"
+            "unidad": "unidades",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000033"
           }
         },
         {
@@ -4530,7 +7466,9 @@
           "source": {
             "nombre": "parmesano rallado",
             "cantidad": 30,
-            "unidad": "g"
+            "unidad": "g",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000050"
           }
         },
         {
@@ -4546,7 +7484,10 @@
             "nombre": "cebolla",
             "cantidad": 0.5,
             "unidad": "unidad",
-            "nota": "unos 80 g"
+            "nota": "unos 80 g",
+            "es_condimento": true,
+            "tipo_condimento": "aromaticos_frescos",
+            "catalogo_ref": "cm-ing-000018"
           }
         },
         {
@@ -4562,12 +7503,15 @@
             "nombre": "aceite de oliva virgen extra",
             "cantidad": 1,
             "unidad": "cucharada",
-            "nota": "15 ml"
+            "nota": "15 ml",
+            "es_condimento": true,
+            "tipo_condimento": "aceites_acidos_y_salsas",
+            "catalogo_ref": "cm-ing-000001"
           }
         },
         {
           "index": 6,
-          "name": "sal y pimienta negra",
+          "name": "sal",
           "quantity": "",
           "note": "al gusto",
           "alternative": "",
@@ -4575,12 +7519,32 @@
           "optional": false,
           "group": "",
           "source": {
-            "nombre": "sal y pimienta negra",
-            "nota": "al gusto"
+            "nombre": "sal",
+            "nota": "al gusto",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000066"
           }
         },
         {
           "index": 7,
+          "name": "pimienta negra",
+          "quantity": "",
+          "note": "al gusto",
+          "alternative": "",
+          "pantry": true,
+          "optional": false,
+          "group": "",
+          "source": {
+            "nombre": "pimienta negra",
+            "nota": "al gusto",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000059"
+          }
+        },
+        {
+          "index": 8,
           "name": "nuez moscada",
           "quantity": "",
           "note": "opcional",
@@ -4590,11 +7554,14 @@
           "group": "",
           "source": {
             "nombre": "nuez moscada",
-            "nota": "opcional"
+            "nota": "opcional",
+            "es_condimento": true,
+            "tipo_condimento": "sal_y_especias",
+            "catalogo_ref": "cm-ing-000047"
           }
         },
         {
-          "index": 8,
+          "index": 9,
           "name": "agua",
           "quantity": "",
           "note": "un poco",
@@ -4604,10 +7571,30 @@
           "group": "",
           "source": {
             "nombre": "agua",
-            "nota": "un poco"
+            "nota": "un poco",
+            "es_condimento": false,
+            "catalogo_ref": "cm-ing-000002"
           }
         }
-      ]
+      ],
+      "shortTitle": "Tortilla de boniato",
+      "shoppingMetadata": {
+        "ingredientes_basicos": [
+          "boniato pelado",
+          "espinacas frescas",
+          "huevos grandes",
+          "parmesano rallado"
+        ]
+      },
+      "catalogueMetadata": {
+        "esquema": "recetario-1.1",
+        "ingredientes_basicos": [
+          "cm-ing-000011",
+          "cm-ing-000026",
+          "cm-ing-000033",
+          "cm-ing-000050"
+        ]
+      }
     },
     {
       "id": "tortilla-francesa",
