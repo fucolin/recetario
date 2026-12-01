@@ -4,7 +4,7 @@ id: lentejas-calabaza-espinacas-400g
 familia: lentejas-calabaza-espinacas
 variante: principal
 titulo: Lentejas cremosas con calabaza y espinacas
-titulo_corto: Lentejas con verduras
+titulo_corto: Lentejas con calabaza
 subtitulo: Guiso especiado y cremoso
 categoria: Guisos
 categoria_menu: Legumbres
