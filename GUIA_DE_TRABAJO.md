@@ -64,6 +64,8 @@ Este es el recorrido canónico; los detalles se desarrollan en [Referencia de tr
 
 ## Catálogo de ingredientes · transición a recetario-1.1
 
+Al crear una receta, consulta las fichas actuales de Casa Marisa y valida los enlaces del maestro antes de guardar el JSON. Sigue el [flujo de vinculación de ingredientes](docs/CATALOGO-INGREDIENTES.md#vincular-ingredientes-al-crear-una-receta).
+
 Las fichas con esquema `recetario-1.1` enlazan ingredientes mediante `catalogo_ref` con IDs numéricos permanentes del registro `datos/catalogo-ingredientes.json`. Conservan el nombre culinario; `ingredientes_basicos`, y las listas de ingredientes/sustituye de sus opciones, utilizan IDs. Las fichas1.0 conservan su estructura por nombres. No interpretar IDs como etiquetas visibles. Véase [contrato del catálogo](docs/CATALOGO-INGREDIENTES.md). Publicar el registro, las fichas, sus maestros sincronizados y el exportador compatible como un conjunto; mantener versiones de preparaciones anteriores.
 
 ## Estilo y datos esenciales

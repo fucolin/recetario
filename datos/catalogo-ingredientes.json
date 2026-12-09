@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextNumber": 134,
+  "nextNumber": 158,
   "products": [
     {
       "id": "cm-ing-000001",
@@ -509,6 +509,10 @@
     {
       "id": "cm-ing-000132",
       "nombre": "Carne"
+    },
+    {
+      "id": "cm-ing-000157",
+      "nombre": "Guisantes congelados"
     }
   ],
   "mergedFrom": {

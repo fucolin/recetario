@@ -4,6 +4,17 @@
 
 Cada producto tiene un ID de la forma `cm-ing-000001`, único, inmutable y no reutilizable. Cambiar un nombre o categoría no cambia el ID. El registro compartido contiene ID y nombre; las clasificaciones y estados de uso de aplicaciones consumidoras son independientes. Mantener la secuencia de altas y comprobar la identidad antes de crear un producto. Conservar correspondencias cuando se retire un duplicado.
 
+## Vincular ingredientes al crear una receta
+
+Casa Marisa asigna la identidad de las fichas nuevas. Al preparar una receta, consulta el catálogo en ese momento con `consultar_catalogo_productos` en la conexión de Casa Marisa. Una ficha recién creada aparece en la siguiente consulta. En el catálogo autenticado también se puede descargar una copia actual para trabajar con las herramientas del recetario.
+
+1. Busca por el nombre completo del ingrediente. Si la receta pide «guisantes congelados», elige esa ficha. Si falta o hay varias coincidencias, resuelve la elección antes de guardar. Las variaciones culinarias, como «boniato pelado», pueden compartir ficha cuando el nombre o los alias lo respaldan.
+2. Guarda el ID en `catalogo_ref` dentro del YAML de la receta. Usa ese mismo ID en los ingredientes básicos y en las alternativas cuando corresponda.
+3. Ejecuta `python tools/vincular_ingredientes.py guardar receta.md --catalogo /ruta/catalogo-casa-marisa.json`. Comprueba los enlaces y guarda el JSON sincronizado. Solo incorpora al registro público las fichas que usa la receta. `buscar` permite consultar la copia descargada por nombre, alias o ID.
+4. Si el control señala un formato incompatible, corrige el enlace en el maestro antes de generar la ficha. La publicación comprueba de nuevo los enlaces nuevos o modificados. Los enlaces históricos que siguen idénticos se pueden revisar aparte.
+
+El catálogo de autoría devuelve identidad, nombre y alias. Las existencias, compras, traslados y preferencias por casa siguen en Casa Marisa.
+
 ## Recetas1.1
 
 El nombre de un ingrediente es el texto para cocinar; `catalogo_ref` es su identidad. «Boniato pelado» conserva nombre, cantidad y unidad y enlaza con Boniato. `ingredientes_basicos` enumera IDs existentes; los básicos se deciden por receta. En `ingredientes_basicos_opciones`, `ingredientes` y `sustituye` también usan IDs; cada sustitución debe apuntar a un básico de la receta.

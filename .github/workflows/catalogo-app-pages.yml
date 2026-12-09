@@ -21,6 +21,13 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r tools/catalogo-app-requirements.txt
+      - name: Validar enlaces de ingredientes nuevos o modificados
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          base="$BEFORE"
+          if ! git cat-file -e "${base}^{commit}" 2>/dev/null; then base=HEAD^; fi
+          python tools/vincular_ingredientes.py validar-cambios --base "$base"
       - name: Generar catálogo del mismo commit que las páginas
         run: >-
           python tools/exportar_catalogo_app.py --source . --commit "$GITHUB_SHA"

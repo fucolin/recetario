@@ -3,6 +3,7 @@
 from pathlib import Path
 from html import escape as e
 import json,re,yaml
+from vincular_ingredientes import validate_links
 
 ROOT=Path(__file__).resolve().parents[1]
 BASE='https://fucolin.github.io/recetario/'
@@ -11,6 +12,7 @@ ID='crema-guisantes-thermomix'
 def main():
     master=ROOT/(ID+'.md')
     d=yaml.safe_load(master.read_text().split('---',2)[1])
+    validate_links(d,json.loads((ROOT/'datos/catalogo-ingredientes.json').read_text()))
     schema={'@context':'https://schema.org','@type':'Recipe','name':d['titulo'],'description':d['subtitulo'],
         'recipeCategory':d['categoria_menu'],'recipeYield':'4 raciones','totalTime':'PT40M',
         'recipeIngredient':d['pdf_ingredientes'],

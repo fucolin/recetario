@@ -26,7 +26,7 @@ encabezado:
   detalle: Con cebolla, puerro y caldo de pollo · 4 raciones · 35–40 min
 ingredientes:
 - nombre: guisantes congelados
-  catalogo_ref: cm-ing-000095
+  catalogo_ref: cm-ing-000157
   es_condimento: false
   cantidad: 400
   unidad: g
@@ -117,7 +117,7 @@ image_width: 1672
 image_height: 941
 pdf: https://fucolin.github.io/recetario/crema-guisantes-thermomix.pdf
 ingredientes_basicos:
-- cm-ing-000095
+- cm-ing-000157
 titulo_corto: Crema de guisantes
 tiempo_nota: Tiempo orientativo; añadir la espera necesaria para que baje la temperatura antes de triturar.
 image_note: Solo el cuenco de crema, sin ingredientes dispuestos a su alrededor ni guarniciones añadidas.
