@@ -1,3 +1,11 @@
+## Crema de guisantes en Thermomix · 09/12/2026
+
+ARG recibido para publicar la revisión 2. Ficha nueva, categoría Purés, cuatro raciones: 400 g de guisantes congelados, 150 g de cebolla, 150 g de puerro, 500 g de caldo de pollo y 70 g de aceite de oliva; sal solo si hace falta. Programas Thermomix conservados. Familia crema-guisantes y variante thermomix; solo una versión, sin selector vacío. Formato de la ficha de pollo en cocotte; fuente discreta a Rosa Ardá · VelocidadCuchara.com. Imagen v2 sin ingredientes alrededor del cuenco. Catálogo 1.1 con IDs existentes, maestros sincronizados, PDF común de una página revisado visualmente, integración de portada/categoría/buscador y NUEVA. No se altera el menú ni las 15 previstas.
+
+Lista explícita: crema-guisantes-thermomix.md, .json, .schema.json, .html y .pdf; images/crema-guisantes-thermomix-ilustracion-v2.jpg; tools/generar_crema_guisantes.py; index.html; categorias/pures.html; datos/estado-fichas.json; IMAGENES_Y_LICENCIAS.md; este resumen. Revisiones, imagen v1 y materiales originales excluidos. Contrato de catálogo, YAML/JSON y noindex comprobados. QA visual HTML previa pendiente por navegador local no disponible; no confundir con revisión visual del PDF. Tras guardar comprobar despliegue y recursos servidos, incluida la presencia de 33 fichas disponibles y 15 previstas en el catálogo del mismo commit. El seguimiento del resultado se conserva por el flujo de continuidad del proyecto.
+
+---
+
 # Continuar en otro chat · Casa Marisa
 
 ## 21/11/2026 · Referencias de ingredientes y alternativas · publicación autorizada

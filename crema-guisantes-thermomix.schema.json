@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Crema de guisantes en Thermomix",
+  "description": "Con cebolla, puerro y caldo de pollo · Thermomix",
+  "recipeCategory": "Purés",
+  "recipeYield": "4 raciones",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "400 g de guisantes congelados",
+    "150 g de cebolla",
+    "150 g de puerro",
+    "500 g de caldo de pollo",
+    "70 g de aceite de oliva",
+    "Sal, solo si hace falta"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Prepara la cebolla y el puerro",
+      "text": "Pela la cebolla y córtala en cuartos. Retira las raíces y la parte verde más dura del puerro, ábrelo a lo largo y lávalo entre las hojas para eliminar la tierra. Córtalo en trozos. Pesa las cantidades de ambos una vez limpios."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Calienta el aceite",
+      "text": "Vierte los 70 g de aceite de oliva en el vaso y programa 5 minutos, temperatura Varoma, velocidad 2."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Trocea y rehoga la base",
+      "text": "Añade la cebolla y el puerro. Trocea 4 segundos a velocidad 4. Baja con la espátula los restos de las paredes hacia las cuchillas y programa 10 minutos, temperatura Varoma, velocidad 2."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Incorpora los guisantes",
+      "text": "Añade los guisantes congelados y rehoga 7 minutos, temperatura Varoma, velocidad 2."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Añade el caldo",
+      "text": "Vierte los 500 g de caldo de pollo y programa 5 minutos, temperatura Varoma, velocidad 3. Comprueba que los guisantes estén tiernos; si aún están firmes, prolonga la cocción antes de triturar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Tritura hasta dejarla fina",
+      "text": "Prueba y añade sal solo si hace falta. Deja que baje la temperatura antes de triturar y sigue las indicaciones de tu modelo de Thermomix para líquidos calientes. Tritura 3 minutos a velocidad 7, aumentando la velocidad progresivamente. Reparte en cuatro cuencos y sirve caliente."
+    }
+  ],
+  "keywords": "guisantes, crema, Thermomix, caldo de pollo",
+  "image": "https://fucolin.github.io/recetario/images/crema-guisantes-thermomix-ilustracion-v2.jpg",
+  "url": "https://fucolin.github.io/recetario/crema-guisantes-thermomix.html",
+  "dateModified": "2026-12-09",
+  "author": {
+    "@type": "Person",
+    "name": "Rosa Ardá"
+  },
+  "isBasedOn": {
+    "@type": "Recipe",
+    "name": "Crema de guisantes",
+    "url": "https://www.velocidadcuchara.com/crema-de-guisantes/"
+  }
+}

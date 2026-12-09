@@ -310,3 +310,9 @@ Ilustraciones generadas con IA para Casa Marisa a partir de los ingredientes y l
 - Estilo: luz natural cálida, encimera beige y vajilla de cerámica clara; referencia visual de las ilustraciones vigentes del recetario.
 - Presentación horizontal 16:9; original conservado en el trabajo privado y JPEG optimizado para web.
 - Sin atribución fotográfica ni licencia de reutilización inventadas.
+
+## Crema de guisantes · Thermomix
+
+- Archivo: `images/crema-guisantes-thermomix-ilustracion-v2.jpg`.
+- Ilustración generada con IA para Casa Marisa. No es una fotografía del plato preparado.
+- Crema fina sin guarnición, sin ingredientes alrededor del plato. Sin licencia de terceros atribuida.
