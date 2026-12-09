@@ -33,12 +33,15 @@ def labels(product):
     return [product['nombre'], *product.get('aliases', [])]
 
 
-def ingredient_links(recipe):
+def linked_lines(recipe):
     for line in recipe.get('ingredientes', []):
         if line.get('catalogo_ref'):
-            yield line['nombre'], line['catalogo_ref']
-        for alternative in line.get('alternativas', []):
-            yield alternative['nombre'], alternative['catalogo_ref']
+            yield line
+        yield from line.get('alternativas', [])
+
+
+def ingredient_links(recipe):
+    return ((line['nombre'], line['catalogo_ref']) for line in linked_lines(recipe))
 
 
 def validate_links(recipe, registry, previous=None):
@@ -50,7 +53,8 @@ def validate_links(recipe, registry, previous=None):
         for label in labels(card):
             exact.setdefault(normalized(label), set()).add(card['id'])
     existing = Counter(ingredient_links(previous or {}))
-    for name, ref in ingredient_links(recipe):
+    for line in linked_lines(recipe):
+        name, ref = line['nombre'], line['catalogo_ref']
         if existing[name, ref]:
             existing[name, ref] -= 1
             continue
@@ -61,10 +65,21 @@ def validate_links(recipe, registry, previous=None):
                 f'{name}: el enlace apunta a {card["nombre"]}. Elige una ficha de {", ".join(sorted(matches))}.')
         requested = {kind for kind, pattern in FORMATS.items() if pattern.search(ingredient)}
         official_labels = [normalized(label) for label in labels(card)]
-        require(not requested or any(
+        if not requested or any(
             requested <= {kind for kind, pattern in FORMATS.items() if pattern.search(label)}
             for label in official_labels
-        ), f'{name}: {card["nombre"]} no acredita el formato {" / ".join(sorted(requested))}.')
+        ):
+            continue
+        base = ingredient
+        for pattern in FORMATS.values():
+            base = pattern.sub(' ', base)
+        if normalized(base) in official_labels:
+            if line.get('generico_confirmado') == {'ingrediente': name, 'id': ref}:
+                continue
+            raise ValueError(f'Para «{name}», «{card["nombre"]}» no acredita el formato. '
+                             f'¿Quieres vincularlo a «{card["nombre"]}» o crear «{name}» en el catálogo?')
+        raise ValueError(f'{name}: {card["nombre"]} no acredita el formato solicitado.')
+
 
 
 def load_live_index(path):

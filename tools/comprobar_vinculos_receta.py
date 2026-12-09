@@ -19,6 +19,15 @@ class RecipeLinksTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'no acredita el formato'):
             validate_links(self.recipe(self.generic['id']), self.registry)
 
+    def test_confirmed_generic(self):
+        recipe = self.recipe(self.generic['id'])
+        line = recipe['ingredientes'][0]
+        line['generico_confirmado'] = {'ingrediente': line['nombre'], 'id': self.generic['id']}
+        validate_links(recipe, self.registry)
+        line['generico_confirmado']['id'] = self.frozen['id']
+        with self.assertRaisesRegex(ValueError, '¿Quieres vincularlo'):
+            validate_links(recipe, self.registry)
+
     def test_only_the_chosen_live_product_enters_the_public_registry(self):
         unrelated = {'id': 'cm-ing-000158', 'nombre': 'Otra ficha'}
         live = {card['id']: card for card in (self.frozen, unrelated)}
