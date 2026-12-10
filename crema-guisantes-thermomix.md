@@ -32,16 +32,14 @@ ingredientes:
   unidad: g
 - nombre: cebolla
   catalogo_ref: cm-ing-000018
-  es_condimento: true
+  es_condimento: false
   cantidad: 150
   unidad: g
-  tipo_condimento: aromaticos_frescos
 - nombre: puerro
   catalogo_ref: cm-ing-000062
-  es_condimento: true
+  es_condimento: false
   cantidad: 150
   unidad: g
-  tipo_condimento: aromaticos_frescos
 - nombre: caldo de pollo
   catalogo_ref: cm-ing-000016
   es_condimento: true
@@ -118,6 +116,8 @@ image_height: 941
 pdf: https://fucolin.github.io/recetario/crema-guisantes-thermomix.pdf
 ingredientes_basicos:
 - cm-ing-000157
+- cm-ing-000018
+- cm-ing-000062
 titulo_corto: Crema de guisantes
 tiempo_nota: Tiempo orientativo; añadir la espera necesaria para que baje la temperatura antes de triturar.
 image_note: Solo el cuenco de crema, sin ingredientes dispuestos a su alrededor ni guarniciones añadidas.

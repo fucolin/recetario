@@ -1,3 +1,11 @@
+## 10/12/2026 · Crema de guisantes: ajuste de básicos autorizado con ARG
+
+Guisantes congelados (cm-ing-000157), cebolla (cm-ing-000018) y puerro (cm-ing-000062) se identifican como ingredientes básicos. Cebolla y puerro pasan a es_condimento false y sin tipo_condimento en esta receta. Caldo de pollo, aceite y sal conservan sus metadatos. Cantidades, preparación Thermomix, texto visible, imagen, HTML, Schema.org, PDF y fecha culinaria se conservan; no regenerar recursos que no cambian.
+
+Lista explícita de publicación: crema-guisantes-thermomix.md, crema-guisantes-thermomix.json y este resumen. YAML/JSON y contrato del catálogo comprobados. Tras guardar verificar el despliegue conjunto y el catálogo servido del mismo commit: tres básicos y cebolla/puerro no condimentos. La publicación anterior completa del 09/12 permanece descrita debajo como antecedente. No deducir de la disponibilidad pública una actualización de las cachés de aplicaciones consumidoras.
+
+---
+
 ## Crema de guisantes en Thermomix · 09/12/2026
 
 ARG recibido para publicar la revisión 2. Ficha nueva, categoría Purés, cuatro raciones: 400 g de guisantes congelados, 150 g de cebolla, 150 g de puerro, 500 g de caldo de pollo y 70 g de aceite de oliva; sal solo si hace falta. Programas Thermomix conservados. Familia crema-guisantes y variante thermomix; solo una versión, sin selector vacío. Formato de la ficha de pollo en cocotte; fuente discreta a Rosa Ardá · VelocidadCuchara.com. Imagen v2 sin ingredientes alrededor del cuenco. Catálogo 1.1 con IDs existentes, maestros sincronizados, PDF común de una página revisado visualmente, integración de portada/categoría/buscador y NUEVA. No se altera el menú ni las 15 previstas.
