@@ -10,7 +10,7 @@ import unicodedata
 
 import yaml
 
-from catalogue_contract import ID, index_registry, require, validate
+from catalogue_contract import ID, WATER_NAMES, PASTA_WATER, water_label, preparation_water, index_registry, require, validate
 
 ROOT = Path(__file__).resolve().parents[1]
 REGISTRY = ROOT / 'datos/catalogo-ingredientes.json'
@@ -57,6 +57,9 @@ def validate_links(recipe, registry, previous=None):
         name, ref = line['nombre'], line['catalogo_ref']
         if existing[name, ref]:
             existing[name, ref] -= 1
+            continue
+        if preparation_water(name):
+            require(ref == preparation_water(name), f'{name}: usa la referencia de Agua.')
             continue
         ingredient = normalized(name)
         card = cards[ref]
@@ -113,6 +116,8 @@ def with_recipe_cards(registry, live, recipe):
     products = list(registry['products'])
     for ref in sorted(used):
         require(ref not in merged, f'{ref}: ficha sustituida por {merged.get(ref)}.')
+        if ref in WATER_NAMES:
+            continue
         if ref not in live:
             require(ref in existing, f'{ref}: no figura en el catálogo actual. Elige la ficha en Casa Marisa.')
             continue
@@ -154,6 +159,44 @@ def write_json(path, value):
     path.write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 
 
+def resolve_water_yaml(source):
+    """Resolve missing and historical water references, preserving comments and the original recipe text."""
+    recipe = yaml.safe_load(source)
+    changes = {}
+
+    def children(node):
+        return {key.value: value for key, value in node.value}
+
+    def visit(line, node):
+        ref = preparation_water(line.get('nombre'))
+        if water_label(line.get('nombre')) == PASTA_WATER and line.get('catalogo_ref') == PASTA_WATER:
+            old = children(node)['catalogo_ref']
+            changes[old.start_mark.index] = (old.end_mark.index, ref)
+            line['catalogo_ref'] = ref
+        elif ref and 'catalogo_ref' not in line:
+            line['catalogo_ref'] = ref
+            if node.flow_style:
+                changes[node.start_mark.index + 1] = f'catalogo_ref: {ref}, '
+            else:
+                mark = node.value[0][0].start_mark
+                changes[mark.index] = f'catalogo_ref: {ref}\n' + ' ' * mark.column
+        if line.get('alternativas'):
+            for branch, child in zip(line['alternativas'], children(node)['alternativas'].value):
+                visit(branch, child)
+
+    nodes = children(yaml.compose(source, Loader=yaml.SafeLoader))
+    for field in ('ingredientes', 'condimentos_opciones'):
+        if recipe.get(field):
+            for line, node in zip(recipe[field], nodes[field].value):
+                visit(line, node)
+    for position in sorted(changes, reverse=True):
+        change = changes[position]
+        end, text = change if isinstance(change, tuple) else (position, change)
+        source = source[:position] + text + source[end:]
+    require(yaml.safe_load(source) == recipe, 'No se pudo conservar el maestro YAML.')
+    return recipe, source
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest='command', required=True)
@@ -169,6 +212,11 @@ def main():
     if args.command == 'validar-cambios':
         validate_changes(args.base)
         return
+    if args.command == 'buscar':
+        ref = preparation_water(args.texto)
+        if ref:
+            print(ref, WATER_NAMES[ref], 'Solo preparación', sep='\t')
+            return
     live = load_live_index(args.catalogo)
     if args.command == 'buscar':
         query = normalized(args.texto)
@@ -180,11 +228,14 @@ def main():
     require(master.parent == ROOT and master.suffix == '.md', 'El maestro debe estar en la raíz del recetario.')
     frontmatter = master.read_text(encoding='utf-8').split('---', 2)
     require(len(frontmatter) == 3 and not frontmatter[0].strip(), 'Maestro sin YAML.')
-    recipe = yaml.safe_load(frontmatter[1])
+    recipe, resolved = resolve_water_yaml(frontmatter[1])
     require(recipe['id'] == master.stem, 'El identificador no coincide con el nombre del archivo.')
     registry = json.loads(REGISTRY.read_text(encoding='utf-8'))
     updated = with_recipe_cards(registry, live, recipe)
     validate_links(recipe, updated)
+    if resolved != frontmatter[1]:
+        frontmatter[1] = resolved
+        master.write_text('---'.join(frontmatter), encoding='utf-8')
     if updated != registry:
         write_json(REGISTRY, updated)
     write_json(master.with_suffix('.json'), recipe)

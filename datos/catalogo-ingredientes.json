@@ -8,7 +8,15 @@
     },
     {
       "id": "cm-ing-000002",
-      "nombre": "Agua"
+      "nombre": "Agua",
+      "aliases": [
+        "agua fría",
+        "agua caliente",
+        "agua templada",
+        "agua hirviendo",
+        "agua de cocción de la pasta",
+        "agua de cocción de pasta"
+      ]
     },
     {
       "id": "cm-ing-000003",

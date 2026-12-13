@@ -6,6 +6,10 @@ Cada producto tiene un ID de la forma `cm-ing-000001`, único, inmutable y no re
 
 ## Vincular ingredientes al crear una receta
 
+Antes de consultar productos, reconoce el agua de preparación. Agua, agua fría, caliente, templada o hirviendo y agua de cocción de la pasta comparten **Agua** (`cm-ing-000002`). Conserva el nombre culinario, las cantidades y las notas. Nunca propongas crear una ficha ni confirmar una genérica para estas aguas. El guardado completa la referencia en el maestro y el JSON. La referencia histórica `cm-ing-000003` se admite al leer fichas anteriores de agua de cocción y se normaliza al volver a guardarlas.
+
+En «agua o caldo de pollo» aplica la regla solo a la rama del agua. Mantén la elección pendiente. No extiendas la regla por coincidencia parcial a agua mineral, agua con gas u otros productos.
+
 Casa Marisa asigna la identidad de las fichas nuevas. Al preparar una receta, consulta el catálogo en ese momento con `consultar_catalogo_productos` en la conexión de Casa Marisa. Una ficha recién creada aparece en la siguiente consulta. En el catálogo autenticado también se puede descargar una copia actual para trabajar con las herramientas del recetario.
 
 1. Busca por el nombre completo del ingrediente. Si la receta pide «guisantes congelados», elige esa ficha. Si falta o hay varias coincidencias, resuelve la elección antes de guardar. Las variaciones culinarias, como «boniato pelado», pueden compartir ficha cuando el nombre o los alias lo respaldan.

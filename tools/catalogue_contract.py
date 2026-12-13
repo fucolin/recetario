@@ -2,12 +2,49 @@
 
 La proyección es un adaptador de preparación, no activa un menú ni resuelve elecciones.
 """
-import copy, re
+import copy, re, unicodedata
 
 ID = re.compile(r'cm-ing-\d{6}')
 
 def require(ok, message):
     if not ok: raise ValueError(message)
+
+# Identidades culinarias reservadas. No dependen del catálogo de compra.
+WATER_NAMES = {
+    'cm-ing-000002': 'Agua',
+    'cm-ing-000003': 'Agua de cocción de la pasta',
+}
+
+PASTA_WATER = 'cm-ing-000003'
+WATER = 'cm-ing-000002'
+
+def water_label(name):
+    if not isinstance(name, str):
+        return None
+    plain = ''.join(c for c in unicodedata.normalize('NFD', name.casefold())
+                    if unicodedata.category(c) != 'Mn')
+    label = ' '.join(plain.split())
+    if label in {'agua', 'agua fria', 'agua hirviendo', 'agua caliente', 'agua templada'}:
+        return WATER
+    if label in {'agua de coccion de la pasta', 'agua de coccion de pasta'}:
+        return PASTA_WATER
+    return None
+
+def preparation_water(name):
+    return WATER if water_label(name) else None
+
+def check_water(line, registry):
+    ref = preparation_water(line.get('nombre'))
+    if ref:
+        require(registry.get(ref, {}).get('nombre') == WATER_NAMES[ref],
+                f'Revisa la referencia de preparación {ref} en el registro.')
+        # Older published recipes can still be read with the pasta-water ID.
+        if water_label(line['nombre']) == PASTA_WATER and line.get('catalogo_ref') == PASTA_WATER:
+            return
+        require(line.get('catalogo_ref') == ref,
+                f'{line["nombre"]}: usa la referencia de preparación {ref}.')
+    elif line.get('catalogo_ref') in WATER_NAMES:
+        raise ValueError(f'{line.get("nombre")}: referencia reservada al agua de preparación.')
 
 def index_registry(registry):
     products=registry.get('products',[])
@@ -26,6 +63,7 @@ def validate(recipe, registry):
     def reference(value):require(isinstance(value,str) and value in idx,'Referencia inexistente')
     def line(i, nested=False):
         require(isinstance(i,dict) and isinstance(i.get('nombre'),str) and bool(i['nombre'].strip()),'Ingrediente inválido')
+        check_water(i, idx)
         if 'catalogo_ref' in i:reference(i['catalogo_ref'])
         options=i.get('alternativas')
         if options is not None:
@@ -65,6 +103,7 @@ def validate(recipe, registry):
         for ref in o['ingredientes']:reference(ref)
         for ref in o.get('sustituye',[]):basic_reference(ref);require(ref in basics,'Sustitución sin básico')
     for o in recipe.get('condimentos_opciones',[]):
+        check_water(o, idx)
         reference(o.get('catalogo_ref'))
         parts=re.findall(r'([a-z_]+)|\[(\d+)\]',o.get('origen',''))
         require(bool(parts),'Origen vacío')
